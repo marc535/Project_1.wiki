@@ -36,3 +36,163 @@ At the end of each game a score is declared, and the score is decided by three f
 
 All this points are combined, and added to your total score. This score is saved for the rest of the game, and every game you play against different characters adds points to your total.
 There is a chance that both characters attack at the same time, in this case, the player has to win de duel by smashing a button as fast and as many times as possible till he wins or loses. Then both players get knocked backed and the weapons are droped on the floor. Both players need to pick them up again. Also deferent characters have attacks that throw their weapon, in this case, they also need to pick the weapon to be able to attack with it.
+
+# Characters
+
+### GEN-AN:
+
+He uses a claw that can be extended by the use of a hidden chain, and also spits venomous gas  to defeat his opponents
+
+Attacks: 
+
+Knee Kick
+Gen-An Deadly Claw
+Crawling
+Poison Cloud Puff
+Slaughterhouse Tumble
+
+### GALFORD:
+
+He fights along side with his dog Poppy, and uses teleportation tecnics and illusions to confuse the opponent.
+
+Attacks:
+
+-Rolling Drop
+-Executioner Slash
+-Leg Throw
+-Stardust Drop
+-Wall Jump
+-Plasma Blade
+-Strike Heads
+
+### HAOHMARU:
+By using his long katana he can deflect attacks and projectiles form the enemies, and he can also send tornados to deal damage.
+
+Attacks: 
+
+-Side Throw
+-Vacuum Overhead Throw
+-Cyclone Slash
+-Crescent Moon Slash
+
+### UKYO:
+
+Ukyo has a more defensive playstyle, reling on counter attacks to defeat the enemies with his katana.
+
+Attacks: 
+
+-Destroy Slash
+-Sky Drop Throw Slash
+-Fall Reprobacy
+-Catch Thow
+-Concealed Sabre Snowfall Slash
+### CHARLOTTE:
+
+She uses a long range weapon that defines her play style, long range attacks to avoid getting close to the opponents.
+
+Attacks:
+
+-Lance de Lion
+-Splash Fount
+-Power Gradation
+### TAMTAM:
+
+Utilizing his long limbs and sword he has one of the longest attack ranges in the game. He can protect itself by throwing skulls.
+
+Attacks:
+
+-Multa Kaput Inclusio
+-Multa Gradius Inclusio
+-Multa Gradius Inclusio
+-Mula Gaboora
+-Paguna Paguna
+-Ahaooh Gabora
+-Pagona Dios
+### KYOSHIRO:
+
+He fights with a spear and fans. Fighting form a distance and mid-range.
+
+Attacks:
+
+ -Lance Throw Fandango
+-Whiling Throw
+-Hair Strangle Fandango
+-Whiling Throw
+-Hair Strangle Fandango
+-Crawling
+-Lion's Tail Blast
+-Twisting Heavens
+-Dance of Fire
+-Cut Wind Fan
+-Smoldering Blood Pounce
+### HANZO:
+
+Being a ninja, he uses the classical moves such as illusions and teleportation’s and then uses bone-breaking grappling.
+
+Attacks:
+
+-Sky Willing Throw
+-Head Throw Slash
+-Head Throw
+-Rolling Aerial Attack
+-Wall Jump
+-Ninja Windsplitter
+-Ninja Shrike Dash
+### JUBEI: 
+
+He fights with a katana plus wakizashi set and uses slow but powerfull attacks, with the ability to parry too.
+
+Attacks:
+
+-Shoulder Throw
+-Pinwheel Throw
+-Sabre Trash
+-Geyser Thrust
+-Tsunami Sabre
+### WAN-FU:
+
+He uses to his massive Chinese sword to deal damage at mid-range, and he can also throw his sword to deal damage at opponents dar away.
+
+Attacks:
+
+-Heavy Slash
+-Swordplay Blade
+-Crushing Tail Smack
+-Tail Crusher
+-Wall Crusher Toss
+-Skull Crusher Slam
+-Rolling Spirit Blast
+-Spirit Blast                  
+
+### NAKORURU: 
+Nakoruru fights with a kodachi, and a hawk named Mamahaha. She is very fast and can recover from attacks fairly quickly
+
+Attacks:
+
+-Cut Sky Throw
+-Whiling Breast Blade
+-Deadly Cut Claw
+-Triple Kick
+-Wall Jump
+-Annu Mutsube
+-Lela Mutsube
+-Annube Yatoro
+
+### EARTHQUAKE:
+The advantage of earthquake over the other characters is his kusarigama reach that can cross the entire map basically. He can spin towards his opponent and his attacks are quite slow.
+
+Attacks:
+
+-Death Throw
+-Skunk Burst
+-Wall Jump
+-Fat Chainsaw
+-Bounding Fat
+
+
+
+
+
+
+
+
