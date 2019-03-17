@@ -13,9 +13,9 @@ The stories take place in the 18th century in Japan, during the seclusion period
 ## **Team members**
 
 * Guillem Turmo ([turmo11](https://github.com/turmo11)) - Management
-* Santiago Moliner ([sanmopre](https://github.com/sanmopre)) - Management
-* Marc Kenneth Dipasupi ([marc535](https://github.com/marc535)) - Management
-* Òscar Tarrés ([oscarta3](https://github.com/oscarta3)) - Management
+* Santiago Moliner ([sanmopre](https://github.com/sanmopre)) - Programmer
+* Marc Kenneth Dipasupi ([marc535](https://github.com/marc535)) - Art Design
+* Òscar Tarrés ([oscarta3](https://github.com/oscarta3)) - Q&A
 
 ## **Team photo**
 
