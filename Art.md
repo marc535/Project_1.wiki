@@ -18,7 +18,29 @@ The concept art of the game transmits perfectly the serious tone of the era and 
 
 ## Sprites:
 
+### Characters:
 
+[Amakusa](https://github.com/marc535/Project_1/tree/master/Assets/Sprite_Sheets/Characters/Amakusa)
+
+[Earthquake](https://github.com/marc535/Project_1/tree/master/Assets/Sprite_Sheets/Characters/Earthquake)
+
+[Galford](https://github.com/marc535/Project_1/tree/master/Assets/Sprite_Sheets/Characters/Galford)
+
+[Gen-An](https://github.com/marc535/Project_1/tree/master/Assets/Sprite_Sheets/Characters/Gen-An)
+
+[Hanzo](https://github.com/marc535/Project_1/tree/master/Assets/Sprite_Sheets/Characters/Hanzo)
+
+[Haohmaru](https://github.com/marc535/Project_1/tree/master/Assets/Sprite_Sheets/Characters/Haohmaru)
+
+[Jubei](https://github.com/marc535/Project_1/tree/master/Assets/Sprite_Sheets/Characters/Jubei)
+
+[Nakoruru](https://github.com/marc535/Project_1/tree/master/Assets/Sprite_Sheets/Characters/Nakoruru)
+
+[Tam Tam](https://github.com/marc535/Project_1/tree/master/Assets/Sprite_Sheets/Characters/Tam%20Tam)
+
+[Ukyo](https://github.com/marc535/Project_1/tree/master/Assets/Sprite_Sheets/Characters/Ukyo)
+
+[Wan-Fu](https://github.com/marc535/Project_1/tree/master/Assets/Sprite_Sheets/Characters/Wan-Fu)
 
 
 ## Level art:
