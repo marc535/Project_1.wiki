@@ -26,7 +26,7 @@ Regarding the Collision Layout and hitboxes of the characters there ar two types
 
 ![](http://samurai.mania.cx/ss/kihon/index_earth/_f5A.gif)
 
-We can find all of hundreds of different Hitboxes in this link: http://samurai.mania.cx/ss/kihon/index_earth/_f5A.gif
+We can find all of hundreds of different Hitboxes in this link: http://samurai.mania.cx/ss/index.html
 
 ## Level Anlysis:
 There are 12 different levels in total and this are notplayed in any order, they are chosen randomly. But every different stage has it's own enemy character that never changes, there are the different levels with their corresponding character:
