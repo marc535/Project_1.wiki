@@ -232,6 +232,7 @@ Attacks:
 
 # Controls
 
+![](https://www.arcade-museum.com/images/118/1181242157309.jpg)
 
 
 
