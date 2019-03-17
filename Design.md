@@ -13,6 +13,9 @@ There are 4 different options inside the Difficulty selection, going from easier
 ###  -Powerups/Items:
 In Samurai Shodown, whenever you receive damage, you charge a bar called POW (stands for power). When you receive enough damage and the bar is completely charged, the character gets a damage bonus on every attack that it deals. Each character has a different charging rate of the POW bar, that means that some characters charge it faster than others.
 Regarding the items, while on a duel, by hitting the enemy there is a chance that he will drop a coin that stays on the floor. By stepping over it, it grants you a total of 3000 points to your total score of the game.
+
+![](https://vignette.wikia.nocookie.net/samurai-shodown/images/b/b2/POW_icon.png/revision/latest?cb=20150725023714)
+
 ## -Enemies/Bosses:
 Here the enemies you fight are the other playable characters. Once you choose your characters to play with, the enemy character is selected randomly. The list of the possible enemies is the following: GEN-AN, GALFORD, HAOHMARU, UKYO, CHARLOTTE, TAMTAM, KYOSHIRO, HANZO, JUBEI, WAN-FU, NAKORURU, EARTHQUAKE.
 
