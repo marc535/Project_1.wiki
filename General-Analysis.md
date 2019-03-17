@@ -25,6 +25,13 @@
 
 ![](https://github.com/marc535/Project_1/blob/master/hqdefault.jpg)
 
+## Market Positioning
+
+At the end of the 20th century, SNK started creating games for Neo Geo. At that time, game industry wasn’t as developed as now, so there wasn’t many competence and they didn’t have the necessity to focus on the market positioning. 
+ 
+Samurai Shodown had a great impact at that time. Among others, it was awarded as the best game and the best fighting game in 1993. It was also awarded with the best album and direction; It was also awarded with the best Neo Geo game and got rewarded with some awards from the Electronic Gaming Monthly. In 1994, it was awarded as the best game in Europe. 
+
+
 ## Technical Profile
 
 The technical profile that we have focused on is the Neo Geo, as Samurai Shodown was first released there.
