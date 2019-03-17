@@ -47,73 +47,75 @@ The concept art of the game transmits perfectly the serious tone of the era and 
 
 ### Seian
 
-Wan-Fu's stage. The stage is set on the oldest of the Four Great Ancient Capitals situated in China (Xi'an).
+Wan-Fu's stage. The stage is set on the oldest of the Four Great Ancient Capitals situated in China (Xi'an). It depicts two giant statues on each side and a stormy weather outdoors. 
 
 ![](https://raw.githubusercontent.com/marc535/Project_1/master/Assets/Map_Stages/Wan-Fu_Stage/1.png)
 
 ### Gairyu Isle (Nigth)
 
-Ukyu's stage. The stage is set on the edge of a rocky beach at nigth.
+Ukyu's stage. The stage is set on the edge of a rocky beach at nigth. Waves hit the rocks and cliffs on the bacground.
 
 ![](https://raw.githubusercontent.com/marc535/Project_1/master/Assets/Map_Stages/Ukyo_Stage/1.png)
 
 ### Green Hell
 
-Tam Tam's stage. The stage is set on a, likely, mesoamerican civilization. It depicts a fountain.
+Tam Tam's stage. The stage is set on a, likely, mesoamerican civilization. It depicts a fountain with mesoamerican art.
 
 ![](https://raw.githubusercontent.com/marc535/Project_1/master/Assets/Map_Stages/Tam_Tam_Stage/1.png)
 
 ### Hokkaido
 
-Nakkoruru's stage. The stage is set on a snowy forest located in Hokkaido, north of Japan.
+Nakkoruru's stage. The stage is set on a snowy forest located in Hokkaido, north of Japan. It depicts a house at the center of the background and, at the side of it, the are differnt animals.
 
 ![](https://raw.githubusercontent.com/marc535/Project_1/master/Assets/Map_Stages/Nakoruru_Stage/1.png)
 
 ### Tokyo
 
-Kyoshiro's stage. The stage is set on a theater in Tokyo.
+Kyoshiro's stage. The stage is set on a theater in Tokyo. The stage of the theater if highly decorated and it has people, probably actors, in the background.
 
 ![](https://raw.githubusercontent.com/marc535/Project_1/master/Assets/Map_Stages/Kyoshiro_Stage/1.png)
 
 ### Gairyu Isle (Day)
 
-Haohmaru's stage. Like Ukyu's stage but at day time.
+Haohmaru's stage. Like Ukyu's stage but at day time. 
 
 ![](https://raw.githubusercontent.com/marc535/Project_1/master/Assets/Map_Stages/Haohmaru_Stage/1.png)
 
 ### Yamagata:
 
-Hanzo's stage. The stage is set on Yamagata prefacture depicted in a grim way.
+Hanzo's stage. The stage is set on Yamagata prefacture depicted in a grim way. The red sky and the desolated expression of the terrain can make someone feel anguish and disgust.
 
 ![](https://raw.githubusercontent.com/marc535/Project_1/master/Assets/Map_Stages/Hanzo_Stage/1.png)
 
 ### Onigami Isle:
 
-Gen-An's stage. The stage is set inside a cave, presumubly Gen-An's house.
+Gen-An's stage. The stage is set inside a cave, presumubly Gen-An's house. There are four bonfires, two in each side, and human skulls, at the center, in the background.
 
 ![](https://raw.githubusercontent.com/marc535/Project_1/master/Assets/Map_Stages/Gen-an_Stage/1.png)
 
 ### San Fransisco:
 
-Galford's stage. The stage is set on the port of San Fransisco.
+Galford's stage. The stage is set on the port of San Fransisco. As such, the port is highly populated and in the background there are a lot of people witnessing the figth. There are also two ship on the shore.
 
 ![](https://raw.githubusercontent.com/marc535/Project_1/master/Assets/Map_Stages/Galford_Stage/1.png)
 
 ### Texas:
 
-Earthquake's stage. The stage is set on a desert in Texas.
+Earthquake's stage. The stage is set on a desert in Texas. No life can be seen except little plants. Cliffs can be seen in the background.
 
 ![](https://raw.githubusercontent.com/marc535/Project_1/master/Assets/Map_Stages/Earthquake_Stage/1.png)
 
 ### Versallies:
 
-Charlotte's stage. The stage is based on the Château de Versailles.
+Charlotte's stage. The stage is based on the Château de Versailles. It is decorated two statues depicting angels on both sides and a giant painting of a knigth riding a horse stomping a person in wall of the background.
 
 ![](https://raw.githubusercontent.com/marc535/Project_1/master/Assets/Map_Stages/Charlotte_Stage/1.png)
 
 ### Shimabara:
 
 Amakusa's and final boss' stage. Separated in two forms, before and after defeating the boss in one round, the stage is set in courtyard with the Shimabara castle in the background.
+
+In the first form there is a giant rock with text craved on it and this has a rope circling it (this could be mean that the rock is sacred). There is also for more rocks, except there are smaller than the one in the center, around the first. Finally, a symbol, presumably made with blood, in front of the giant rock. 
 
 ![](https://raw.githubusercontent.com/marc535/Project_1/master/Assets/Map_Stages/Amakusa_Stage/1/1.png)
 ![](https://raw.githubusercontent.com/marc535/Project_1/master/Assets/Map_Stages/Amakusa_Stage/2/1.png)
