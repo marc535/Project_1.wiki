@@ -1,7 +1,7 @@
 ## **Page content**
 
 1. [Genre](https://github.com/marc535/Project_1/wiki/General-Analysis#genre)
-2. 
+2. [Similar Games](https://github.com/marc535/Project_1/wiki/General-Analysis#similar-games)
 3. 
 
 ## Genre
