@@ -2,7 +2,7 @@
 
 1. [Genre](https://github.com/marc535/Project_1/wiki/General-Analysis#genre)
 2. [Similar Games](https://github.com/marc535/Project_1/wiki/General-Analysis#similar-games)
-3. 
+3. [Technical Profile]()
 
 ## Genre
 
@@ -23,3 +23,11 @@
 **Mortal Kombat**
 
 ![](https://github.com/marc535/Project_1/blob/master/hqdefault.jpg)
+
+## Technical Profile
+
+The technical profile that we have focused on is the Neo Geo, as Samurai Shodown was first released there.
+
+**CPU:** Central Processor: Motorola 68000, 12MHz.
+ 
+Coprocessor: Zilog Z80 at 4MHz
