@@ -230,6 +230,28 @@ Attacks:
 
 ![](https://vignette.wikia.nocookie.net/snk/images/0/0c/Earthquakess.gif/revision/latest?cb=20100410092901)
 
+## Non-Playable Characters:
+
+### Mamahaha: 
+One of Nakoruru's animals, it follows her around the match.
+
+![](https://vignette.wikia.nocookie.net/snk/images/5/5d/Nakorurussbird.gif/revision/latest?cb=20100505135810)
+
+### Poppy:
+Poppy is Galford's adopted dog, and trained with him since he was small. During the game stays close to Galford.
+
+![](https://vignette.wikia.nocookie.net/snk/images/b/b7/Poppyss.gif/revision/latest?cb=20100505123004)
+
+### Kuroko:
+He is the ninja referee of all the games that the player plays.
+
+![](https://vignette.wikia.nocookie.net/snk/images/7/7c/Kurokoss2.gif/revision/latest?cb=20100517175407)
+
+### Shiro Tokisada Amakusa:
+He is the final boss of the game, and his intention is to steal all the energy form the warriors and resurrect Ambrosia.
+
+![](https://vignette.wikia.nocookie.net/snk/images/6/67/Amakusass.gif/revision/latest?cb=20100517181222)
+
 # Controls
 
 ![](https://www.arcade-museum.com/images/118/1181242157309.jpg)
