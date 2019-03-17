@@ -146,7 +146,7 @@ At the end of each game a score is declared, and the score is decided by three f
  -Hitting percentage: Your percentage of successful hits adds points to your total score.
 
 All this points are combined, and added to your total score. This score is saved for the rest of the game, and every game you play against different characters adds points to your total.
-There is a chance that both characters attack at the same time, in this case, the player has to win de duel by smashing a button as fast and as many times as possible till he wins or loses. Then both players get knocked backed and the weapons are droped on the floor. Both players need to pick them up again. Also deferent characters have attacks that throw their weapon, in this case, they also need to pick the weapon to be able to attack with it.
+There is a chance that both characters attack at the same time, in this case, the player has to win de duel by smashing a button as fast and as many times as possible till he wins or loses. Then both players get knocked backed and the weapons are droped on the floor. Both players need to pick them up again. Also deferent characters have attacks that throw their weapon, in this case, they also need to pick the weapon to be able to attack with it. There could also be the case that your weapon brakes, in that case you continue the match with your fists and legs, all characters have a different rate at witch the weapon brakes.
 
 # Characters
 
