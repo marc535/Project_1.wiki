@@ -77,8 +77,7 @@ Attacks:
 -Cyclone Slash
 -Crescent Moon Slash
 
-![](https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwj6yMKbt4nhAhUCXRoKHZ55CnwQjRx6BAgBEAU&url=%2Furl%3Fsa%3Di%26rct%3Dj%26q%3D%26esrc%3Ds%26source%3Dimages%26cd%3D%26ved%3D%26url%3Dhttps%253A%252F%252Fwww.redbubble.com%252Fes%252Fpeople%252Fidaspark%252Fworks%252F28942746-haohmaru%253Fp%253Dart-print%26psig%3DAOvVaw1Xkg87cWrb67mukyroB2ME%26ust%3D1552920862762951&psig=AOvVaw1Xkg87cWrb67mukyroB2ME&ust=1552920862762951)
-
+![](https://vignette.wikia.nocookie.net/snk/images/a/af/P_chara03.jpg/revision/latest?cb=20090624032221)
 ### UKYO:
 
 Ukyo has a more defensive playstyle, reling on counter attacks to defeat the enemies with his katana.
