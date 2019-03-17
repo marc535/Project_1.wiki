@@ -51,3 +51,23 @@ On-board ROM: 512 KB[26]
 * Fix layer graphics: 128 KB
 * Z80 sound: 128 KB
 * 68000 BIOS: 128 KB
+
+## Display 
+
+* GPU chipset:[27]
+    * SNK LSPC2-A2 (line sprite generator & VRAM interface) @ 24 MHz[26]
+    * SNK PRO-B0 (palette arbiter)[28]
+    * SNK PRO-A0, NEO-B1, NEO-GRC[29]
+* GPU graphics data bus: 24-bit [30][31]
+* Display resolution: 320×224 px (many games only use the centermost 304 px),[26] progressive scan
+* Color palette: 65,536 (16-bit) (not RGB565, but RGB666, where the lowest bit of each channel is shared with one bit)[26]
+* Maximum colors on screen: 4096 (12-bit)
+* Maximum sprites on screen: 380
+* Minimum sprite size: 16×16 px
+* Maximum sprite size: 16×512 px
+* Maximum sprites per scanline: 96
+* Maximum sprite pixels per scanline: 1536 px[26]
+* Static tilemap plane: 1 (512×256 px fix layer)[26]
+* Scrolling tilemap planes: 1-3 (optional, using sprites), with line & column scroll effects[26][32]
+* Aspect ratio: 4:3
+* A/V output: RF, composite video/RCA audio, RGB (with separate 21 pin RGB cable FCG-9, or European standard RGB SCART cable).
