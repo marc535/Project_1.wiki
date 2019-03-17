@@ -4,8 +4,9 @@
 
 ## **Samurai Shodown**
 
-Samurai Shodown is a competitive fighting game by SNK for the NEO GEO arcade and home platform and got released in 1993. 
-The stories take place in the 18th century in Japan, during the seclusion period. Shiro Tokisada Amakusa, slain in 1638 by the forces of the Tokugawa Shogunate is revived as a satanic demon. Driven by hatred for the Shogunate, he unleashes his dark powers to bring chaos to the world.
+Samurai Shodown is a competitive fighting game series developed by SNK for the NEO GEO platform and got released the seventh of July, 1993. 
+
+The stories take place in the 18th century in Japan, during the seclusion period. Shiro Tokisada Amakusa was slain in 1638 by the forces of the Tokugawa Shogunate and he is revived as a satanic demon. Driven by his hate for the force that killed him, he uses his dark powers to bring chaos to the world.
 
 ![](https://github.com/marc535/Project_1/blob/master/in-game-screenshots.jpg)
 
