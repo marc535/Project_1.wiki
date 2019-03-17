@@ -22,6 +22,10 @@ Here the enemies you fight are the other playable characters. Once you choose yo
 We can also find some bonus levels, where the player has to kill “boxing dummies” as fast as possible to score extra points.
 
 ###  -Collision Layout:
+Regarding the Collision Layout and hitboxes of the characters there ar two types of hitboxes: Damage and Character. The character ones are defined by squares (represented by the color blue) that encapsulate the character with normally 2 or 3 subdivisions of squares to make it more precise around the body of the character. Once any of both characters attacks, an Attack hitbox is created represented by the color red. If an Attack hitbox “touches” a character hitbox, the character will receive damage corresponding to the attack that hit it. The character hitboxes aren’t static, they change shape depending on the position of the character. Here we can se an example of the Character and Attack hitboxes:
+
+![](http://samurai.mania.cx/ss/kihon/index_earth/_f5A.gif)
+
 
 
 # Gameplay:
