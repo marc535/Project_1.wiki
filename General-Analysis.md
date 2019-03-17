@@ -109,3 +109,63 @@ The SNK video chipset allows the system to draw sprites that can be 16 to 512 pi
 ## History of the game:
 
 Samurai Shodown was released by SNK the 7th of July, 1993. The game was developed and published for the Neo Geo arcade and home platform.
+
+## Versions
+
+### Arcade
+
+JP: July 07, 1993
+
+NA: 1993
+
+### Neo Geo
+
+WW: August 11, 1993
+
+### Neo-Geo CD
+
+WW: September 9, 1994 Neo Geo Pocket Color
+
+JP: December 25, 1998
+
+EU: 1998
+
+### Game Boy
+
+JP: June 30, 1994
+
+### Super NES
+
+JP: September 22, 1994
+
+NA: November 1994
+
+### Genesis
+
+JP: November 19, 1994
+
+NA: 1994
+
+EU: 1994
+
+### Game Gear
+
+JP: December 9, 1994
+
+NA: 1994
+
+### Sega CD
+
+NA: 1995
+
+EU: June 1995
+
+### 3DO
+
+JP: February 10, 1995
+
+NA: 1995
+
+### FM Towns
+
+JP: September 1995
