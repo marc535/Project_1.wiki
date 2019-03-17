@@ -28,6 +28,47 @@ Regarding the Collision Layout and hitboxes of the characters there ar two types
 
 We can find all of hundreds of different Hitboxes in this link: http://samurai.mania.cx/ss/kihon/index_earth/_f5A.gif
 
+
+## Endings
+Each character has a unique ending at the end of the game:
+
+### Haohmaru ending:
+When Haohmaru beats Amakusa, Oshizu appears. Oshizu is Haohmaru lover. She tells him to stay with her but he can't chose betwen his sword or his women an then he leaves. Then we can see him fighting a random woman.
+
+### Nakoruru's ending:
+All of his animal group her and she decides to go back to her home.
+
+### Ukyo Tachibana’s ending:
+Some randome young women appear but he ingores them and he goes for his lover and throws her a flower crown.
+
+### Galford D. Weller‘s ending:
+He destroys Palenque before appearing and then decides to leave with his dogs.
+
+### Hanzo Hattori’s ending:
+Hanzo wants to commit suicide but his younglings stop him because they want to learn his skills.
+
+### Jubei Yagyu’s ending:
+After defeating the boss he makes fun about how easy was the fight and proceeds to read a note.
+
+### Charlotte Christine de Colde’s ending:
+After defeating the enemy a pidgeon brings a note with the message that the french revolution has started and she goes to Paris.
+
+### Wan - Fu’s ending:
+After wining he decides that the only thing worth in japan is shushi, so he decides to go back to china.
+
+### Tam Tam’s ending:
+He brings the magic stone Palanque to his home town and leave it there.
+
+### Kyoshiro Senryo’s ending:
+He relaices that this is a good place to practice Kabuki and there is a crowd cheering him.
+
+### Earthquake’s ending:
+He stoles all the tresures as this was his main purpose.
+
+### Ge-An Shiranui’s ending:
+Suddenly An?s wife appears and beggs him to stay with her but he leaves regardles.
+
+
 # Gameplay:
 
 ### How to play the game:
