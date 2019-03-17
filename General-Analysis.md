@@ -2,8 +2,9 @@
 
 1. [Genre](https://github.com/marc535/Project_1/wiki/General-Analysis#genre)
 2. [Similar Games](https://github.com/marc535/Project_1/wiki/General-Analysis#similar-games)
-3. [Technical Profile](https://github.com/marc535/Project_1/wiki/General-Analysis#technical-profile)
-4. [History of the game](https://github.com/marc535/Project_1/wiki/General-Analysis#history-of-the-game)
+3. [Market Positioning](https://github.com/marc535/Project_1/wiki/General-Analysis#market-positioning)
+4. [Technical Profile](https://github.com/marc535/Project_1/wiki/General-Analysis#technical-profile)
+5. [History of the game](https://github.com/marc535/Project_1/wiki/General-Analysis#history-of-the-game)
 
 ## Genre
 
