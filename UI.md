@@ -10,7 +10,7 @@
 ### Title screen
 ![](https://github.com/marc535/Project_1/blob/master/title.png)
 ### Tutorial screen
-![](tutorial.gif)
+
 
 # HUD Analysis
 # Spritesheets
