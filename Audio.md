@@ -1,6 +1,6 @@
 ## PAGE CONTENT:
 
-    Music
+  Music
     FX
     Characters
         Charlotte
@@ -21,6 +21,4 @@
     Story
     List of Game Music and FX
 
-
 ## Music:
-
