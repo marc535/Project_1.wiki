@@ -76,8 +76,7 @@ Attacks:
 -Vacuum Overhead Throw
 -Cyclone Slash
 -Crescent Moon Slash
-
-![](https://vignette.wikia.nocookie.net/snk/images/a/af/P_chara03.jpg/revision/latest?cb=20090624032221)
+![](https://vignette.wikia.nocookie.net/snk/images/d/d5/Haohmaruss.gif/revision/latest?cb=20100429054831)
 ### UKYO:
 
 Ukyo has a more defensive playstyle, reling on counter attacks to defeat the enemies with his katana.
