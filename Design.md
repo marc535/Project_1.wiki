@@ -94,8 +94,12 @@ Each character has a unique ending at the end of the game:
 ### Haohmaru ending:
 When Haohmaru beats Amakusa, Oshizu appears. Oshizu is Haohmaru lover. She tells him to stay with her but he can't chose betwen his sword or his women an then he leaves. Then we can see him fighting a random woman.
 
+![](https://raw.githubusercontent.com/albertec1/Samurai-Shodown-Project/master/Design/Endings/Haohmaru.gif)
+
 ### Nakoruru's ending:
 All of his animal group her and she decides to go back to her home.
+
+![](https://raw.githubusercontent.com/albertec1/Samurai-Shodown-Project/master/Design/Endings/Nakorurur.gif)
 
 ### Ukyo Tachibana’s ending:
 Some randome young women appear but he ingores them and he goes for his lover and throws her a flower crown.
