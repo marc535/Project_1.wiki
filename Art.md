@@ -44,6 +44,9 @@ The concept art of the game transmits perfectly the serious tone of the era and 
 
 [Wan-Fu](https://github.com/marc535/Project_1/tree/master/Assets/Sprite_Sheets/Characters/Wan-Fu)
 
+### Additional sprites
+
+[Ending Sprites](https://github.com/marc535/Project_1/tree/master/Assets/Sprite_Sheets/Additional%20Sprites%20Endings)
 
 ## Level art:
 
