@@ -8,9 +8,13 @@
 
 [Endings](https://github.com/marc535/Project_1/tree/master/Assets/audio/Endings)
 
-## Character Names:
+## Character's Names:
+
+[Character Names](https://github.com/marc535/Project_1/tree/master/Assets/audio/FX%20SAMURAI/Characters%20Names)
 
 ## Charactert sounds:
+
+[Characters sounds](https://github.com/marc535/Project_1/tree/master/Assets/audio/FX%20SAMURAI/Characters%20Sounds)
 
 ## History:
 
