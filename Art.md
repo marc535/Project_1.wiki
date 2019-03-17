@@ -45,4 +45,76 @@ The concept art of the game transmits perfectly the serious tone of the era and 
 
 ## Level art:
 
+### Seian
 
+Wan-Fu's stage. The stage is set on the oldest of the Four Great Ancient Capitals situated in China (Xi'an).
+
+![](https://raw.githubusercontent.com/marc535/Project_1/master/Assets/Map_Stages/Wan-Fu_Stage/1.png)
+
+### Gairyu Isle (Nigth)
+
+Ukyu's stage. The stage is set on the edge of a rocky beach at nigth.
+
+![](https://raw.githubusercontent.com/marc535/Project_1/master/Assets/Map_Stages/Ukyo_Stage/1.png)
+
+### Green Hell
+
+Tam Tam's stage. The stage is set on a, likely, mesoamerican civilization. It depicts a fountain.
+
+![](https://raw.githubusercontent.com/marc535/Project_1/master/Assets/Map_Stages/Tam_Tam_Stage/1.png)
+
+### Hokkaido
+
+Nakkoruru's stage. The stage is set on a snowy forest located in Hokkaido, north of Japan.
+
+![](https://raw.githubusercontent.com/marc535/Project_1/master/Assets/Map_Stages/Nakoruru_Stage/1.png)
+
+### Tokyo
+
+Kyoshiro's stage. The stage is set on a theater in Tokyo.
+
+![](https://raw.githubusercontent.com/marc535/Project_1/master/Assets/Map_Stages/Kyoshiro_Stage/1.png)
+
+### Gairyu Isle (Day)
+
+Haohmaru's stage. Like Ukyu's stage but at day time.
+
+![](https://raw.githubusercontent.com/marc535/Project_1/master/Assets/Map_Stages/Haohmaru_Stage/1.png)
+
+### Yamagata:
+
+Hanzo's stage. The stage is set on Yamagata prefacture depicted in a grim way.
+
+![](https://raw.githubusercontent.com/marc535/Project_1/master/Assets/Map_Stages/Hanzo_Stage/1.png)
+
+### Onigami Isle:
+
+Gen-An's stage. The stage is set inside a cave, presumubly Gen-An's house.
+
+![](https://raw.githubusercontent.com/marc535/Project_1/master/Assets/Map_Stages/Gen-an_Stage/1.png)
+
+### San Fransisco:
+
+Galford's stage. The stage is set on the port of San Fransisco.
+
+![](https://raw.githubusercontent.com/marc535/Project_1/master/Assets/Map_Stages/Galford_Stage/1.png)
+
+### Texas:
+
+Earthquake's stage. The stage is set on a desert in Texas.
+
+![](https://raw.githubusercontent.com/marc535/Project_1/master/Assets/Map_Stages/Earthquake_Stage/1.png)
+
+### Versallies:
+
+Charlotte's stage. The stage is based on the Château de Versailles.
+
+![](https://raw.githubusercontent.com/marc535/Project_1/master/Assets/Map_Stages/Charlotte_Stage/1.png)
+
+### Shimabara:
+
+Amakusa's and final boss' stage. Separated in two forms, before and after defeating the boss in one round, the stage is set in courtyard with the Shimabara castle in the background.
+
+![](https://raw.githubusercontent.com/marc535/Project_1/master/Assets/Map_Stages/Amakusa_Stage/1/1.png)
+![](https://raw.githubusercontent.com/marc535/Project_1/master/Assets/Map_Stages/Amakusa_Stage/2/1.png)
+![](https://raw.githubusercontent.com/marc535/Project_1/master/Assets/Map_Stages/Amakusa_Stage/End/1.png)
