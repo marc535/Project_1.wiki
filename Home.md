@@ -15,3 +15,15 @@ The stories take place in the 18th century in Japan, during the seclusion period
 * Santiago Moliner ([sanmopre](https://github.com/sanmopre))
 * Marc Kenneth Dipasupi ([marc535](https://github.com/marc535))
 * Òscar Tarrés ([oscarta3](https://github.com/oscarta3))
+
+## **Team photo**
+
+![](https://github.com/marc535/Project_1/blob/master/team-photo.jpeg)
+
+## **Index**
+
+1. [General Analysis](https://github.com/marc535/Project_1/wiki/General-Analysis)
+2. [Design](https://github.com/marc535/Project_1/wiki/Design)
+3. [UI](https://github.com/marc535/Project_1/wiki/UI)
+4. [Audio](https://github.com/marc535/Project_1/wiki/Audio)
+5. [Art](https://github.com/marc535/Project_1/wiki/Art)
