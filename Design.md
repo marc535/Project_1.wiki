@@ -28,6 +28,16 @@ Regarding the Collision Layout and hitboxes of the characters there ar two types
 
 We can find all of hundreds of different Hitboxes in this link: http://samurai.mania.cx/ss/kihon/index_earth/_f5A.gif
 
+## Level Anlysis:
+There are 12 different levels in total and this are notplayed in any order, they are chosen randomly. But every different stage has it's own enemy character that never changes, there are the different levels with their corresponding character:
+
+Charlotte's stage:
+
+![](https://snk.fandom.com/wiki/File:Sscharlottebg.gif)
+
+Earthquake stage:
+
+![](https://snk.fandom.com/wiki/File:Ssearthquakebg.gif)
 
 ## Endings
 Each character has a unique ending at the end of the game:
