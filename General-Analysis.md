@@ -107,3 +107,5 @@ The SNK video chipset allows the system to draw sprites that can be 16 to 512 pi
 **Arcade:** Removable memory card: 68-pin.
 
 ## History of the game:
+
+Samurai Shodown was released by SNK the 7th of July, 1993. The game was developed and published for the Neo Geo arcade and home platform.
