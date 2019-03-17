@@ -2,7 +2,7 @@
 
 1. [Genre](https://github.com/marc535/Project_1/wiki/General-Analysis#genre)
 2. [Similar Games](https://github.com/marc535/Project_1/wiki/General-Analysis#similar-games)
-3. [Technical Profile](https://github.com/marc535/Project_1/wiki/General-Analysis/_edit#technical-profile)
+3. [Technical Profile](https://github.com/marc535/Project_1/wiki/General-Analysis#technical-profile)
 
 ## Genre
 
