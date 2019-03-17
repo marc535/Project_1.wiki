@@ -12,7 +12,7 @@ There are 4 different options inside the Difficulty selection, going from easier
 ![](https://www.mobygames.com/images/shots/l/105972-samurai-shodown-neo-geo-screenshot-the-microscopical-menu.png)
 ###  -Powerups/Items:
 In Samurai Shodown, whenever you receive damage, you charge a bar called POW (stands for power). When you receive enough damage and the bar is completely charged, the character gets a damage bonus on every attack that it deals. Each character has a different charging rate of the POW bar, that means that some characters charge it faster than others.
-Regarding the items, while on a duel, by hitting the enemy there is a chance that he will drop a coin that stays on the floor. By stepping over it, it grants you a total of 3000 points to your total score of the game.
+Regarding the items, while on a duel, by hitting the enemy there is a chance that he will drop a coin that stays on the floor. By stepping over it, it grants you a total of 3000 points to your total score of the game. There are also items that can be droped randomly from the sky such as meat or bombs. Meat grants you health when you collect it and the bomb explodes, but can be blocked if timed properly.
 
 ![](https://vignette.wikia.nocookie.net/samurai-shodown/images/b/b2/POW_icon.png/revision/latest?cb=20150725023714)
 
