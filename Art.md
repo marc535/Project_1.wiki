@@ -115,7 +115,9 @@ Charlotte's stage. The stage is based on the Château de Versailles. It is decor
 
 Amakusa's and final boss' stage. Separated in two forms, before and after defeating the boss in one round, the stage is set in courtyard with the Shimabara castle in the background.
 
-In the first form there is a giant rock with text craved on it and this has a rope circling it (this could be mean that the rock is sacred). There is also for more rocks, except there are smaller than the one in the center, around the first. Finally, a symbol, presumably made with blood, in front of the giant rock. 
+In the first form there is a giant rock with text craved on it and this has a rope circling it (this could be mean that the rock is sacred). There is also for more rocks, except there are smaller than the one in the center, around the first. Finally, a symbol, presumably made with blood, in front of the giant rock.
+
+In the second form, after defeating the boss for the first time, the giant rock breaks in half on a espectacular way with ligth rays coming in contact with it.
 
 ![](https://raw.githubusercontent.com/marc535/Project_1/master/Assets/Map_Stages/Amakusa_Stage/1/1.png)
 ![](https://raw.githubusercontent.com/marc535/Project_1/master/Assets/Map_Stages/Amakusa_Stage/2/1.png)
