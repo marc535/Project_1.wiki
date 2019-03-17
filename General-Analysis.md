@@ -54,6 +54,8 @@ On-board ROM: 512 KB[26]
 
 ## Display 
 
+The SNK video chipset allows the system to draw sprites that can be 16 to 512 pixels tall. It can draw up to 96 sprites per scanline for a total of 380 sprites on the screen at a time.
+
 * GPU chipset:[27]
     * SNK LSPC2-A2 (line sprite generator & VRAM interface) @ 24 MHz[26]
     * SNK PRO-B0 (palette arbiter)[28]
@@ -87,13 +89,15 @@ On-board ROM: 512 KB[26]
 
 ## Power:
 
-Source: DC 9 V adapter
-Consumption: 5 W newer Systems
+**Source:** DC 9 V adapter
+
+**Consumption:** 5 W newer Systems
 
 ## Dimensions:
 
-Console: 325 mm (width) × 237 mm (depth) × 60 mm (height).
-Controller: 280 mm (width) × 190 mm (depth) × 95 mm (height).
+**Console:** 325 mm (width) × 237 mm (depth) × 60 mm (height).
+
+**Controller:** 280 mm (width) × 190 mm (depth) × 95 mm (height).
 
 ## Storage:
 
