@@ -26,10 +26,12 @@ Regarding the Collision Layout and hitboxes of the characters there ar two types
 
 ![](http://samurai.mania.cx/ss/kihon/index_earth/_f5A.gif)
 
-
+We can find all of hundreds of different Hitboxes in this link: http://samurai.mania.cx/ss/kihon/index_earth/_f5A.gif
 
 # Gameplay:
-How to play the game:
+
+### How to play the game:
+
 Samurai Shodown is a fighting game, so the premise is really simple, defeat your opponent. By using the different attacks that each character has, the player has to empty the opponent’s health bar before the enemy empties your health bar. The movement in this game is restricted in the 2d plane that means that the player can move from left to right and on the vertical plane by jumping. While the fight is taking place, both characters will fill a bat situated in the corner called pow (for power). It fill when you get hit, and when it’s full, your attack will deal more damage. This bar does not reset between rounds, and different characters fill it in different ratios.
  The player selects a difficulty, and afterwards chooses the character that he is going to be using for the rest of the fight till he dies or wins. 
 
@@ -228,7 +230,7 @@ Attacks:
 
 ![](https://vignette.wikia.nocookie.net/snk/images/0/0c/Earthquakess.gif/revision/latest?cb=20100410092901)
 
-
+# Controls
 
 
 
