@@ -74,6 +74,8 @@ The concept art of the game transmits perfectly the serious tone of the era and 
 
 ### Additional sprites
 
+[Objects](https://github.com/marc535/Project_1/tree/master/Assets/Sprite_Sheets/Objects)
+
 [Ending Sprites](https://github.com/marc535/Project_1/tree/master/Assets/Sprite_Sheets/Additional%20Sprites%20Endings)
 
 ## Level art:
