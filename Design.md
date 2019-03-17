@@ -104,33 +104,52 @@ All of his animal group her and she decides to go back to her home.
 ### Ukyo Tachibana’s ending:
 Some randome young women appear but he ingores them and he goes for his lover and throws her a flower crown.
 
+![](https://raw.githubusercontent.com/albertec1/Samurai-Shodown-Project/master/Design/Endings/Ukyo.gif)
+
 ### Galford D. Weller‘s ending:
 He destroys Palenque before appearing and then decides to leave with his dogs.
+
+![](https://raw.githubusercontent.com/albertec1/Samurai-Shodown-Project/master/Design/Endings/Galdford.gif)
 
 ### Hanzo Hattori’s ending:
 Hanzo wants to commit suicide but his younglings stop him because they want to learn his skills.
 
+![](https://raw.githubusercontent.com/albertec1/Samurai-Shodown-Project/master/Design/Endings/Hanzo.gif)
+
 ### Jubei Yagyu’s ending:
 After defeating the boss he makes fun about how easy was the fight and proceeds to read a note.
+
+![](https://raw.githubusercontent.com/albertec1/Samurai-Shodown-Project/master/Design/Endings/Jubei.gif)
 
 ### Charlotte Christine de Colde’s ending:
 After defeating the enemy a pidgeon brings a note with the message that the french revolution has started and she goes to Paris.
 
+![](https://raw.githubusercontent.com/albertec1/Samurai-Shodown-Project/master/Design/Endings/Charlotte.gif)
+
 ### Wan - Fu’s ending:
 After wining he decides that the only thing worth in japan is shushi, so he decides to go back to china.
+
+![](https://raw.githubusercontent.com/albertec1/Samurai-Shodown-Project/master/Design/Endings/Wan%20Fu.gif)
 
 ### Tam Tam’s ending:
 He brings the magic stone Palanque to his home town and leave it there.
 
+![](https://raw.githubusercontent.com/albertec1/Samurai-Shodown-Project/master/Design/Endings/Tam%20Tam.gif)
+
 ### Kyoshiro Senryo’s ending:
 He relaices that this is a good place to practice Kabuki and there is a crowd cheering him.
+
+![](https://raw.githubusercontent.com/albertec1/Samurai-Shodown-Project/master/Design/Endings/Kyoshiro.gif)
 
 ### Earthquake’s ending:
 He stoles all the tresures as this was his main purpose.
 
+![](https://raw.githubusercontent.com/albertec1/Samurai-Shodown-Project/master/Design/Endings/Earthquake.gif)
+
 ### Ge-An Shiranui’s ending:
 Suddenly An?s wife appears and beggs him to stay with her but he leaves regardles.
 
+![](https://raw.githubusercontent.com/albertec1/Samurai-Shodown-Project/master/Design/Endings/Gen%20An.gif)
 
 # Gameplay:
 
