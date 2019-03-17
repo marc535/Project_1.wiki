@@ -15,6 +15,7 @@
 
 [HUD Analysis](https://github.com/marc535/Project_1/wiki/UI/_edit#hud-analysis)
 
+
 [Spritesheets](https://github.com/marc535/Project_1/wiki/UI/_edit#spritesheets)
 # Menu Workflow
 
@@ -52,4 +53,11 @@ Before going back to the main menu, the player is asked if he would like to play
 
 ![](https://github.com/marc535/Project_1/blob/master/gameover.png)
 # HUD Analysis
+The HUD is composed by different elements:
+* Top-left corner: LIFEBAR shows your health and decreases as your opponent damages you
+* Bottom-left corner: POWERBAR gets filled as your opponent damages you, once it is full your attacks deal extra damage for a few seconds
+* Top-center: TIMER which decreases from 99 seconds to 00 seconds, once it gets there the match is over
+* Bottom-center: LEVEL which shows the difficulty
+* Bottom-right: CREDITS left
+![](https://github.com/marc535/Project_1/blob/master/Assets/Sprite_Sheets/UI/HUDAnalysis.png)
 # Spritesheets
