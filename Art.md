@@ -44,6 +44,32 @@ The concept art of the game transmits perfectly the serious tone of the era and 
 
 [Wan-Fu](https://github.com/marc535/Project_1/tree/master/Assets/Sprite_Sheets/Characters/Wan-Fu)
 
+### Map
+
+[Amakasu's stage](https://github.com/marc535/Project_1/tree/master/Assets/Map_Stages/Amakusa_Stage)
+
+[Charlotte's stage](https://github.com/marc535/Project_1/tree/master/Assets/Map_Stages/Charlotte_Stage)
+
+[Earthquake's stage](https://github.com/marc535/Project_1/tree/master/Assets/Map_Stages/Earthquake_Stage)
+
+[Galford's stage](https://github.com/marc535/Project_1/tree/master/Assets/Map_Stages/Galford_Stage)
+
+[Gen-An's stage](https://github.com/marc535/Project_1/tree/master/Assets/Map_Stages/Gen-an_Stage)
+
+[Hanzo's stage](https://github.com/marc535/Project_1/tree/master/Assets/Map_Stages/Hanzo_Stage)
+
+[Haohmaru's stage](https://github.com/marc535/Project_1/tree/master/Assets/Map_Stages/Haohmaru_Stage)
+
+[Kyoshiro's stage](https://github.com/marc535/Project_1/tree/master/Assets/Map_Stages/Kyoshiro_Stage)
+
+[Nakoruru's stage](https://github.com/marc535/Project_1/tree/master/Assets/Map_Stages/Nakoruru_Stage)
+
+[Tam Tam's stage](https://github.com/marc535/Project_1/tree/master/Assets/Map_Stages/Tam_Tam_Stage)
+
+[Ukyo's stage](https://github.com/marc535/Project_1/tree/master/Assets/Map_Stages/Ukyo_Stage)
+
+[Wan-Fu's stage](https://github.com/marc535/Project_1/tree/master/Assets/Map_Stages/Wan-Fu_Stage)
+
 ### Additional sprites
 
 [Ending Sprites](https://github.com/marc535/Project_1/tree/master/Assets/Sprite_Sheets/Additional%20Sprites%20Endings)
