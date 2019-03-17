@@ -71,3 +71,32 @@ On-board ROM: 512 KB[26]
 * Scrolling tilemap planes: 1-3 (optional, using sprites), with line & column scroll effects[26][32]
 * Aspect ratio: 4:3
 * A/V output: RF, composite video/RCA audio, RGB (with separate 21 pin RGB cable FCG-9, or European standard RGB SCART cable).
+
+## Sound:
+
+* Sound chip: Yamaha YM2610 (it gives the system 15 channels of sound)
+* 4 concurrent FM channels (voices), four operators per channel
+* 3 SSG channels
+* 1 programmable noise channel
+* ADPCM-A: 6 ADPCM channels, 18.5 kHz sampling rate, 12-bit audio depth[33]
+* ADPCM-B: 1 ADPCM channel, 1.85–55.5 kHz sampling rate, 16-bit audio depth[33]
+* 2 interval timers
+* 1 low frequency oscillator (LFO)
+* Sound/Work RAM: 2KB
+* Sound ROM: 128 KB on-board (only less than 32 KB used), up to 512 KB sound ROM on cartridges
+
+## Power:
+
+Source: DC 9 V adapter
+Consumption: 5 W newer Systems
+
+## Dimensions:
+
+Console: 325 mm (width) × 237 mm (depth) × 60 mm (height).
+Controller: 280 mm (width) × 190 mm (depth) × 95 mm (height).
+
+## Storage:
+
+**Console:** Removable memory card: 2KB or 68-pin JEIDA ver
+
+**Arcade:** Removable memory card: 68-pin.
