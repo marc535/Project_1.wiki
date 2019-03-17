@@ -22,6 +22,8 @@ The concept art of the game transmits perfectly the serious tone of the era and 
 
 [Amakusa](https://github.com/marc535/Project_1/tree/master/Assets/Sprite_Sheets/Characters/Amakusa)
 
+[Charlotte](https://github.com/marc535/Project_1/tree/master/Assets/Sprite_Sheets/Characters/Charlotte)
+
 [Earthquake](https://github.com/marc535/Project_1/tree/master/Assets/Sprite_Sheets/Characters/Earthquake)
 
 [Galford](https://github.com/marc535/Project_1/tree/master/Assets/Sprite_Sheets/Characters/Galford)
