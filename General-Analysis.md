@@ -3,6 +3,7 @@
 1. [Genre](https://github.com/marc535/Project_1/wiki/General-Analysis#genre)
 2. [Similar Games](https://github.com/marc535/Project_1/wiki/General-Analysis#similar-games)
 3. [Technical Profile](https://github.com/marc535/Project_1/wiki/General-Analysis#technical-profile)
+4. [Technical Profile](https://github.com/marc535/Project_1/wiki/General-Analysis#technical-profile)
 
 ## Genre
 
@@ -28,12 +29,12 @@
 
 The technical profile that we have focused on is the Neo Geo, as Samurai Shodown was first released there.
 
-## CPU: 
+### CPU: 
 **Central Processor:** Motorola 68000, 12MHz.
 
 **Coprocessor:** Zilog Z80 at 4MHz
 
-## RAM:
+### RAM:
 
 RAM: 214 KB SRAM[26]
 
@@ -52,7 +53,7 @@ On-board ROM: 512 KB[26]
 * Z80 sound: 128 KB
 * 68000 BIOS: 128 KB
 
-## Display 
+### Display 
 
 The SNK video chipset allows the system to draw sprites that can be 16 to 512 pixels tall. It can draw up to 96 sprites per scanline for a total of 380 sprites on the screen at a time.
 
@@ -74,7 +75,7 @@ The SNK video chipset allows the system to draw sprites that can be 16 to 512 pi
 * Aspect ratio: 4:3
 * A/V output: RF, composite video/RCA audio, RGB (with separate 21 pin RGB cable FCG-9, or European standard RGB SCART cable).
 
-## Sound:
+### Sound:
 
 * Sound chip: Yamaha YM2610 (it gives the system 15 channels of sound)
 * 4 concurrent FM channels (voices), four operators per channel
@@ -87,20 +88,22 @@ The SNK video chipset allows the system to draw sprites that can be 16 to 512 pi
 * Sound/Work RAM: 2KB
 * Sound ROM: 128 KB on-board (only less than 32 KB used), up to 512 KB sound ROM on cartridges
 
-## Power:
+### Power:
 
 **Source:** DC 9 V adapter
 
 **Consumption:** 5 W newer Systems
 
-## Dimensions:
+### Dimensions:
 
 **Console:** 325 mm (width) × 237 mm (depth) × 60 mm (height).
 
 **Controller:** 280 mm (width) × 190 mm (depth) × 95 mm (height).
 
-## Storage:
+### Storage:
 
 **Console:** Removable memory card: 2KB or 68-pin JEIDA ver
 
 **Arcade:** Removable memory card: 68-pin.
+
+## History of the game:
