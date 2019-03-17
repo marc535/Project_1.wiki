@@ -33,7 +33,7 @@ There are 12 different levels in total and this are notplayed in any order, they
 
 Charlotte's stage:
 
-![](https://snk.fandom.com/wiki/File:Sscharlottebg.gif)
+![](https://vignette.wikia.nocookie.net/snk/images/6/63/Sscharlottebg.gif/revision/latest/scale-to-width-down/150?cb=20100721093831)
 
 Earthquake stage:
 
