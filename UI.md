@@ -59,5 +59,13 @@ The HUD is composed by different elements:
 * Top-center: TIMER which decreases from 99 seconds to 00 seconds, once it gets there the match is over
 * Bottom-center: LEVEL which shows the difficulty
 * Bottom-right: CREDITS left
+
 ![](https://github.com/marc535/Project_1/blob/master/Assets/Sprite_Sheets/UI/HUDAnalysis.png)
 # Spritesheets
+The UI also has a variety of elements that repeat over time:
+
+![](https://github.com/marc535/Project_1/blob/master/Assets/Sprite_Sheets/UI/1.png)
+![](https://github.com/marc535/Project_1/blob/master/Assets/Sprite_Sheets/UI/2.png)
+![](https://github.com/marc535/Project_1/blob/master/Assets/Sprite_Sheets/UI/3.png)
+![](https://github.com/marc535/Project_1/blob/master/Assets/Sprite_Sheets/UI/4.png)
+![](https://github.com/marc535/Project_1/blob/master/Assets/Sprite_Sheets/UI/5.png)
