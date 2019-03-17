@@ -36,6 +36,8 @@ The concept art of the game transmits perfectly the serious tone of the era and 
 
 [Jubei](https://github.com/marc535/Project_1/tree/master/Assets/Sprite_Sheets/Characters/Jubei)
 
+[Kyoshiro](https://github.com/marc535/Project_1/tree/master/Assets/Sprite_Sheets/Characters/Kyoshiro)
+
 [Nakoruru](https://github.com/marc535/Project_1/tree/master/Assets/Sprite_Sheets/Characters/Nakoruru)
 
 [Tam Tam](https://github.com/marc535/Project_1/tree/master/Assets/Sprite_Sheets/Characters/Tam%20Tam)
