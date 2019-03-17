@@ -27,5 +27,17 @@ The characters chosen have a small dialogue and then get into battle screen
 ### Battle stages
 There are 12 different stages that may vary depending on the day or the round:
 [Stages](https://github.com/marc535/Project_1/wiki/Art#level-art)
+### End of battle screen
+When the battle is over, the score appears on the screen and later on the winner appears on a closer view saying a small sentence of celebration:
+
+![](https://github.com/marc535/Project_1/blob/master/Assets/Sprite_Sheets/UI/highscore.png)
+
+![](https://github.com/marc535/Project_1/blob/master/Assets/Sprite_Sheets/UI/winnignscreen.gif)
+### Returning screen
+Before going back to the main menu, the player is asked if he would like to play again and a combo appears on top of him, there is also a countdown in case the player takes too long, in that case or if he refuses to play again it automatically goes to a game over screen and then returns to the main menu:
+
+![](https://github.com/marc535/Project_1/blob/master/Assets/Sprite_Sheets/UI/anotherplayrequestcontinue.png)
+
+![](https://github.com/marc535/Project_1/blob/master/gameover.png)
 # HUD Analysis
 # Spritesheets
