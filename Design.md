@@ -1,16 +1,16 @@
-### DESIGN:
+# DESIGN:
 
 ## Narrative Structure:
 Shiro Tokisada Amukasa, a very famous Japanese martyr, was killed in 1638 by the Tokugawa Shogunate because of his participation in a revolt in Shimabara. After his death, Shiro is revived as a powerful demon. Shiro is filled with revenge against the Tokugawa Shogunate and unleashes all his dark power against them. Some warriors form around the world(some fictional and some historically accurate) unite to defeat this source of darkness. (Shiro is also a real character that existed in Japan).
 
-### Analysis of each level:
+## Analysis of each level:
 
-## -Difficulty: 
+###  -Difficulty: 
 There are 4 different options inside the Difficulty selection, going from easier to harder in the following order: 
 1. Easy   2.Normal   3 Hard.   4. MVS 
 
 ![](https://www.mobygames.com/images/shots/l/105972-samurai-shodown-neo-geo-screenshot-the-microscopical-menu.png)
-## -Powerups/Items:
+###  -Powerups/Items:
 In Samurai Shodown, whenever you receive damage, you charge a bar called POW (stands for power). When you receive enough damage and the bar is completely charged, the character gets a damage bonus on every attack that it deals. Each character has a different charging rate of the POW bar, that means that some characters charge it faster than others.
 Regarding the items, while on a duel, by hitting the enemy there is a chance that he will drop a coin that stays on the floor. By stepping over it, it grants you a total of 3000 points to your total score of the game.
 ## -Enemies/Bosses:
@@ -18,10 +18,10 @@ Here the enemies you fight are the other playable characters. Once you choose yo
 
 We can also find some bonus levels, where the player has to kill “boxing dummies” as fast as possible to score extra points.
 
-## -Collision Layout:
+###  -Collision Layout:
 
 
-## Gameplay:
+# Gameplay:
 How to play the game:
 Samurai Shodown is a fighting game, so the premise is really simple, defeat your opponent. By using the different attacks that each character has, the player has to empty the opponent’s health bar before the enemy empties your health bar. The movement in this game is restricted in the 2d plane that means that the player can move from left to right and on the vertical plane by jumping. While the fight is taking place, both characters will fill a bat situated in the corner called pow (for power). It fill when you get hit, and when it’s full, your attack will deal more damage. This bar does not reset between rounds, and different characters fill it in different ratios.
  The player selects a difficulty, and afterwards chooses the character that he is going to be using for the rest of the fight till he dies or wins. 
