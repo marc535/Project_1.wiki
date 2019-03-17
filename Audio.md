@@ -51,7 +51,7 @@ Charlotte
         2nd round win
         When Charlotte dies (KO)
 
-Earthquake
+# Earthquake
 
     Introduction (by Kuroko)
     Hits
@@ -69,7 +69,7 @@ Earthquake
         2nd round win
         When Earthquake dies (KO)
 
-Galford
+# Galford
 
     Introduction (by Kuroko)
     Hits
@@ -93,7 +93,7 @@ Galford
         2nd round win
         When Galford dies (KO)
 
-Gen An
+# Gen An
 
     Introduction (by Kuroko)
     Hits
@@ -111,7 +111,7 @@ Gen An
         2nd round win
         When Gen An dies (KO)
 
-Hanzo
+# Hanzo
 
     Introduction (by Kuroko)
     Hits
@@ -132,7 +132,7 @@ Hanzo
         2nd round win
         When Hanzo dies (KO)
 
-Haohmaru
+# Haohmaru
 
     Introduction (by Kuroko)
     Hits
@@ -156,7 +156,7 @@ Haohmaru
         2nd round win
         When Haohmaru dies (KO)
 
-Ukyo
+# Ukyo
 
     Introduction (by Kuroko)
     Hits
@@ -178,7 +178,7 @@ Ukyo
         2nd round win
         When Ukyo dies (KO)
 
-Jubei
+# Jubei
 
     Introduction (by Kuroko)
     Hits
@@ -198,7 +198,7 @@ Jubei
         2nd round win
         When Jubei dies (KO)
 
-Kyoshiro
+# Kyoshiro
 
     Introduction (by Kuroko)
     When Kyoshiro is hitted
@@ -215,7 +215,7 @@ Kyoshiro
         2nd round win
         When Kyoshiro dies (KO)
 
-Nakoruru
+# Nakoruru
 
     Introduction (by Kuroko)
     Hits
@@ -235,7 +235,7 @@ Nakoruru
         2nd round win
         When Nakoruru dies (KO)
 
-Tam Tam
+# Tam Tam
 
     Introduction (by Kuroko)
     When Tam Tam is hitted
@@ -251,7 +251,7 @@ Tam Tam
         Round won
         When Tam Tam dies (KO)
 
-Wan-Fu
+# Wan-Fu
 
     Introduction (by Kuroko)
     Hits
@@ -269,7 +269,7 @@ Wan-Fu
         2nd round win
         When Wan-Fu dies (KO)
 
-Kuroko
+# Kuroko
 
     Kuroko 1
     Kuroko 2
@@ -287,7 +287,7 @@ Kuroko
     Kuroko 14
     Kuroko 15
 
-General FX Sounds
+## General FX Sounds
 
     A Click 1
     A Click 2
@@ -316,7 +316,7 @@ General FX Sounds
     Punch 2
     Sword Draw
 
-Menu
+## Menu
 
     Character Selecting
     Fight Score
@@ -325,7 +325,7 @@ Menu
     Selecting Character
     Time Finished
 
-Story
+## Story
 
     Initial Credits
 
