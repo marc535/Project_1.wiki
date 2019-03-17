@@ -1,6 +1,6 @@
 ## **Page content**
 
-1. 
+1. [Genre](https://github.com/marc535/Project_1/wiki/General-Analysis#genre)
 2. 
 3. 
 
