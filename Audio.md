@@ -6,6 +6,8 @@
 
 ## Endings:
 
+[Endings](https://github.com/marc535/Project_1/tree/master/Assets/audio/Endings)
+
 ## Character Names:
 
 ## Charactert sounds:
