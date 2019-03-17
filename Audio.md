@@ -1,4 +1,4 @@
-## PAGE CONTENT:
+****## PAGE CONTENT:
 
     Music
     FX
@@ -253,7 +253,7 @@ Charlotte
 
 # Wan-Fu
 
-    Introduction (by Kuroko)
+    [Introducction](https://github.com/marc535/Project_1/blob/master/Assets/audio/FX%20SAMURAI/Characters%20Names/Samurai%20Shodown%20-%20Hanzo.wav)
     Hits
         Hit 1
     When Wan-Fu is hitted
