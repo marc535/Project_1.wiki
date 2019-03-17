@@ -53,6 +53,8 @@ Crawling
 Poison Cloud Puff
 Slaughterhouse Tumble
 
+![](https://vignette.wikia.nocookie.net/snk/images/6/6c/Genanss.gif/revision/latest?cb=20100509121828)
+
 ### GALFORD:
 
 He fights along side with his dog Poppy, and uses teleportation tecnics and illusions to confuse the opponent.
@@ -66,6 +68,8 @@ Attacks:
 -Wall Jump
 -Plasma Blade
 -Strike Heads
+
+![](https://vignette.wikia.nocookie.net/snk/images/6/6d/Galfordss.gif/revision/latest?cb=20100505122811)
 
 ### HAOHMARU:
 By using his long katana he can deflect attacks and projectiles form the enemies, and he can also send tornados to deal damage.
@@ -90,6 +94,9 @@ Attacks:
 -Fall Reprobacy
 -Catch Thow
 -Concealed Sabre Snowfall Slash
+
+![](https://vignette.wikia.nocookie.net/snk/images/b/b2/Ukyoss.gif/revision/latest?cb=20100507153833)
+
 ### CHARLOTTE:
 
 She uses a long range weapon that defines her play style, long range attacks to avoid getting close to the opponents.
@@ -99,6 +106,9 @@ Attacks:
 -Lance de Lion
 -Splash Fount
 -Power Gradation
+
+![](https://vignette.wikia.nocookie.net/snk/images/3/3b/Charlottess.gif/revision/latest?cb=20100429062227)
+
 ### TAMTAM:
 
 Utilizing his long limbs and sword he has one of the longest attack ranges in the game. He can protect itself by throwing skulls.
@@ -112,6 +122,9 @@ Attacks:
 -Paguna Paguna
 -Ahaooh Gabora
 -Pagona Dios
+
+![](https://vignette.wikia.nocookie.net/snk/images/1/1f/Tamtamss.gif/revision/latest?cb=20100509115937)
+
 ### KYOSHIRO:
 
 He fights with a spear and fans. Fighting form a distance and mid-range.
@@ -129,6 +142,9 @@ Attacks:
 -Dance of Fire
 -Cut Wind Fan
 -Smoldering Blood Pounce
+
+![](https://vignette.wikia.nocookie.net/snk/images/a/aa/Kyoshiross.gif/revision/latest?cb=20100517225537)
+
 ### HANZO:
 
 Being a ninja, he uses the classical moves such as illusions and teleportation’s and then uses bone-breaking grappling.
@@ -142,6 +158,9 @@ Attacks:
 -Wall Jump
 -Ninja Windsplitter
 -Ninja Shrike Dash
+
+![](https://vignette.wikia.nocookie.net/snk/images/d/d4/Hanzohattoriss.gif/revision/latest?cb=20100507163710)
+
 ### JUBEI: 
 
 He fights with a katana plus wakizashi set and uses slow but powerfull attacks, with the ability to parry too.
@@ -153,6 +172,9 @@ Attacks:
 -Sabre Trash
 -Geyser Thrust
 -Tsunami Sabre
+
+![](https://vignette.wikia.nocookie.net/snk/images/c/c1/Jubeiyagyuss.gif/revision/latest?cb=20100429053538)
+
 ### WAN-FU:
 
 He uses to his massive Chinese sword to deal damage at mid-range, and he can also throw his sword to deal damage at opponents dar away.
@@ -168,6 +190,8 @@ Attacks:
 -Rolling Spirit Blast
 -Spirit Blast                  
 
+![](https://vignette.wikia.nocookie.net/snk/images/1/14/Wanfuss.gif/revision/latest?cb=20100509115158)
+
 ### NAKORURU: 
 Nakoruru fights with a kodachi, and a hawk named Mamahaha. She is very fast and can recover from attacks fairly quickly
 
@@ -182,6 +206,8 @@ Attacks:
 -Lela Mutsube
 -Annube Yatoro
 
+![](https://vignette.wikia.nocookie.net/snk/images/d/d8/Nakoruruss.gif/revision/latest?cb=20100521001230)
+
 ### EARTHQUAKE:
 The advantage of earthquake over the other characters is his kusarigama reach that can cross the entire map basically. He can spin towards his opponent and his attacks are quite slow.
 
@@ -193,6 +219,7 @@ Attacks:
 -Fat Chainsaw
 -Bounding Fat
 
+![](https://vignette.wikia.nocookie.net/snk/images/0/0c/Earthquakess.gif/revision/latest?cb=20100410092901)
 
 
 
