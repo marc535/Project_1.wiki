@@ -3,20 +3,21 @@
 ### index:
 
 [Narrative structure](https://github.com/marc535/Project_1/wiki/Design#narrative-structure)
--Analysis of each level
 
--Enemies/bosses
 
--Level Anlysis
+-[Analysis of each level](https://github.com/marc535/Project_1/wiki/Design#analysis-of-each-level)
 
--Endings
+-[Enemires/Bosses](https://github.com/marc535/Project_1/wiki/Design#-enemiesbosses)
 
--Gameplay
+-[Level analysis](https://github.com/marc535/Project_1/wiki/Design#level-anlysis)
 
--Characters
+-[Endings](https://github.com/marc535/Project_1/wiki/Design#endings)
 
--Controls
+-[Gameplay](https://github.com/marc535/Project_1/wiki/Design#gameplay)
 
+-[Characters](https://github.com/marc535/Project_1/wiki/Design#characters)
+
+-[Characters](https://github.com/marc535/Project_1/wiki/Design#characters)
 
 
 
