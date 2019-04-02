@@ -259,10 +259,9 @@ Attacks:
 
 -Crescent Moon Slash 2250
 
-![](https://pbs.twimg.com/media/D3I40XPWkAAwCEC.png)
-
 ![](https://vignette.wikia.nocookie.net/snk/images/d/d5/Haohmaruss.gif/revision/latest?cb=20100429054831)
 
+![](https://pbs.twimg.com/media/D3I40XPWkAAwCEC.png)
 ### UKYO:
 
 Ukyo has a more defensive playstyle, reling on counter attacks to defeat the enemies with his katana.
