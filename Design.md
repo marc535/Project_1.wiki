@@ -1,6 +1,4 @@
 # DESIGN:
-
-### index:
 * [Narrative structure](https://github.com/marc535/Project_1/wiki/Design#narrative-structure)
 * [Analysis of each level](https://github.com/marc535/Project_1/wiki/Design#analysis-of-each-level)
     * [Difficulty](https://github.com/marc535/Project_1/wiki/Design#-difficulty)
