@@ -544,3 +544,141 @@ Round ending:
 
 ### Amakusa:
 
+Hits:
+
+[Hit 01](https://github.com/marc535/Project_1/blob/master/Assets/audio/FX%20SAMURAI/Characters%20Sounds/BOSS%20-%20Amakusa/Samurai%20Shodown%20-%20Amakusa%20-%2001.wav)
+
+When hitted:
+
+[Hitten 01](https://github.com/marc535/Project_1/blob/master/Assets/audio/FX%20SAMURAI/Characters%20Sounds/BOSS%20-%20Amakusa/Samurai%20Shodown%20-%20Amakusa%20-%20Hitted%201.wav)
+
+[Hitten 02](https://github.com/marc535/Project_1/blob/master/Assets/audio/FX%20SAMURAI/Characters%20Sounds/BOSS%20-%20Amakusa/Samurai%20Shodown%20-%20Amakusa%20-%20Hitted%202.wav)
+
+[Hitten 03](https://github.com/marc535/Project_1/blob/master/Assets/audio/FX%20SAMURAI/Characters%20Sounds/BOSS%20-%20Amakusa/Samurai%20Shodown%20-%20Amakusa%20-%20Hitted%203.wav)
+
+[Hitten 04](https://github.com/marc535/Project_1/blob/master/Assets/audio/FX%20SAMURAI/Characters%20Sounds/BOSS%20-%20Amakusa/Samurai%20Shodown%20-%20Amakusa%20-%20Hitted%204.wav)
+
+[Hitten 05](https://github.com/marc535/Project_1/blob/master/Assets/audio/FX%20SAMURAI/Characters%20Sounds/BOSS%20-%20Amakusa/Samurai%20Shodown%20-%20Amakusa%20-%20Hitted%205.wav)
+
+[Hitten 06](https://github.com/marc535/Project_1/blob/master/Assets/audio/FX%20SAMURAI/Characters%20Sounds/BOSS%20-%20Amakusa/Samurai%20Shodown%20-%20Amakusa%20-%20Hitted%206.wav)
+
+Combos:
+
+[Dark Destroyer](https://github.com/marc535/Project_1/blob/master/Assets/audio/FX%20SAMURAI/Characters%20Sounds/BOSS%20-%20Amakusa/Samurai%20Shodown%20-%20Amakusa%20-%20Dark%20Destroyer.wav)
+
+[Evil Hornet Gouger](https://github.com/marc535/Project_1/blob/master/Assets/audio/FX%20SAMURAI/Characters%20Sounds/BOSS%20-%20Amakusa/Samurai%20Shodown%20-%20Amakusa%20-%20Evil%20Hornet%20Gouger.wav)
+
+[Holy Spirit Slicer](https://github.com/marc535/Project_1/blob/master/Assets/audio/FX%20SAMURAI/Characters%20Sounds/BOSS%20-%20Amakusa/Samurai%20Shodown%20-%20Amakusa%20-%20Holy%20Spirit%20Slicer.wav)
+
+[Judgment Blow](https://github.com/marc535/Project_1/blob/master/Assets/audio/FX%20SAMURAI/Characters%20Sounds/BOSS%20-%20Amakusa/Samurai%20Shodown%20-%20Amakusa%20-%20Judgment%20Blow.wav)
+
+[Miasma Plasma](https://github.com/marc535/Project_1/blob/master/Assets/audio/FX%20SAMURAI/Characters%20Sounds/BOSS%20-%20Amakusa/Samurai%20Shodown%20-%20Amakusa%20-%20Miasma%20Plasma.wav)
+
+Round ending:
+
+[Celebration 01](https://github.com/marc535/Project_1/blob/master/Assets/audio/FX%20SAMURAI/Characters%20Sounds/BOSS%20-%20Amakusa/Samurai%20Shodown%20-%20Amakusa%20-%20Celebration%201.wav)
+
+[Celebration 02](https://github.com/marc535/Project_1/blob/master/Assets/audio/FX%20SAMURAI/Characters%20Sounds/BOSS%20-%20Amakusa/Samurai%20Shodown%20-%20Amakusa%20-%20Celebration%202.wav)
+
+[Celebration 03](https://github.com/marc535/Project_1/blob/master/Assets/audio/FX%20SAMURAI/Characters%20Sounds/BOSS%20-%20Amakusa/Samurai%20Shodown%20-%20Amakusa%20-%20Celebration%203.wav)
+
+[Celebration 04](https://github.com/marc535/Project_1/blob/master/Assets/audio/FX%20SAMURAI/Characters%20Sounds/BOSS%20-%20Amakusa/Samurai%20Shodown%20-%20Amakusa%20-%20Celebration%204.wav)
+
+[KO](https://github.com/marc535/Project_1/blob/master/Assets/audio/FX%20SAMURAI/Characters%20Sounds/BOSS%20-%20Amakusa/Samurai%20Shodown%20-%20Amakusa%20-%20Final%20Falling.wav)
+
+### Referee
+
+[01](https://github.com/marc535/Project_1/blob/master/Assets/audio/FX%20SAMURAI/Characters%20Sounds/Referee/Samurai%20Shodown%20-%20Referee%20-%2001.wav)
+
+[02](https://github.com/marc535/Project_1/blob/master/Assets/audio/FX%20SAMURAI/Characters%20Sounds/Referee/Samurai%20Shodown%20-%20Referee%20-%2002.wav)
+
+[03](https://github.com/marc535/Project_1/blob/master/Assets/audio/FX%20SAMURAI/Characters%20Sounds/Referee/Samurai%20Shodown%20-%20Referee%20-%2003.wav)
+
+[04](https://github.com/marc535/Project_1/blob/master/Assets/audio/FX%20SAMURAI/Characters%20Sounds/Referee/Samurai%20Shodown%20-%20Referee%20-%2004.wav)
+
+[05](https://github.com/marc535/Project_1/blob/master/Assets/audio/FX%20SAMURAI/Characters%20Sounds/Referee/Samurai%20Shodown%20-%20Referee%20-%2005.wav)
+
+[06](https://github.com/marc535/Project_1/blob/master/Assets/audio/FX%20SAMURAI/Characters%20Sounds/Referee/Samurai%20Shodown%20-%20Referee%20-%2006.wav)
+
+[07](https://github.com/marc535/Project_1/blob/master/Assets/audio/FX%20SAMURAI/Characters%20Sounds/Referee/Samurai%20Shodown%20-%20Referee%20-%2007.wav)
+
+[08](https://github.com/marc535/Project_1/blob/master/Assets/audio/FX%20SAMURAI/Characters%20Sounds/Referee/Samurai%20Shodown%20-%20Referee%20-%2008.wav)
+
+[09](https://github.com/marc535/Project_1/blob/master/Assets/audio/FX%20SAMURAI/Characters%20Sounds/Referee/Samurai%20Shodown%20-%20Referee%20-%2009.wav)
+
+[10](https://github.com/marc535/Project_1/blob/master/Assets/audio/FX%20SAMURAI/Characters%20Sounds/Referee/Samurai%20Shodown%20-%20Referee%20-%2010.wav)
+
+[11](https://github.com/marc535/Project_1/blob/master/Assets/audio/FX%20SAMURAI/Characters%20Sounds/Referee/Samurai%20Shodown%20-%20Referee%20-%2011.wav)
+
+[12](https://github.com/marc535/Project_1/blob/master/Assets/audio/FX%20SAMURAI/Characters%20Sounds/Referee/Samurai%20Shodown%20-%20Referee%20-%2012.wav)
+
+[13](https://github.com/marc535/Project_1/blob/master/Assets/audio/FX%20SAMURAI/Characters%20Sounds/Referee/Samurai%20Shodown%20-%20Referee%20-%2013.wav)
+
+[14](https://github.com/marc535/Project_1/blob/master/Assets/audio/FX%20SAMURAI/Characters%20Sounds/Referee/Samurai%20Shodown%20-%20Referee%20-%2014.wav)
+
+[15](https://github.com/marc535/Project_1/blob/master/Assets/audio/FX%20SAMURAI/Characters%20Sounds/Referee/Samurai%20Shodown%20-%20Referee%20-%2015.wav)
+
+## General FX:
+
+[A - 01](https://github.com/marc535/Project_1/blob/master/Assets/audio/FX%20SAMURAI/Characters%20Sounds/Common/Samurai%20Shodown%20-%20A-%2001.wav)
+
+[A - 02](https://github.com/marc535/Project_1/blob/master/Assets/audio/FX%20SAMURAI/Characters%20Sounds/Common/Samurai%20Shodown%20-%20A-%2002.wav)
+
+[A - 03](https://github.com/marc535/Project_1/blob/master/Assets/audio/FX%20SAMURAI/Characters%20Sounds/Common/Samurai%20Shodown%20-%20A-%2003.wav)
+
+[A (FAST) - 01](https://github.com/marc535/Project_1/blob/master/Assets/audio/FX%20SAMURAI/Characters%20Sounds/Common/Samurai%20Shodown%20-%20A%20(FAST)-%2001.wav)
+
+[A (FAST) - 02](https://github.com/marc535/Project_1/blob/master/Assets/audio/FX%20SAMURAI/Characters%20Sounds/Common/Samurai%20Shodown%20-%20A%20(FAST)-%2002.wav)
+
+[A (FAST) - 03](https://github.com/marc535/Project_1/blob/master/Assets/audio/FX%20SAMURAI/Characters%20Sounds/Common/Samurai%20Shodown%20-%20A%20(FAST)-%2003.wav)
+
+[A (LONG) - 01](https://github.com/marc535/Project_1/blob/master/Assets/audio/FX%20SAMURAI/Characters%20Sounds/Common/Samurai%20Shodown%20-%20A%20(LONG)-%2001.wav)
+
+[A (LONG) - 02](https://github.com/marc535/Project_1/blob/master/Assets/audio/FX%20SAMURAI/Characters%20Sounds/Common/Samurai%20Shodown%20-%20A%20(LONG)-%2002.wav)
+
+[A (LONG) - 03](https://github.com/marc535/Project_1/blob/master/Assets/audio/FX%20SAMURAI/Characters%20Sounds/Common/Samurai%20Shodown%20-%20A%20(LONG)-%2003.wav)
+
+[B - 01](https://github.com/marc535/Project_1/blob/master/Assets/audio/FX%20SAMURAI/Characters%20Sounds/Common/Samurai%20Shodown%20-%20B-%2001.wav)
+
+[B - 02](https://github.com/marc535/Project_1/blob/master/Assets/audio/FX%20SAMURAI/Characters%20Sounds/Common/Samurai%20Shodown%20-%20B-%2002.wav)
+
+[B - 03](https://github.com/marc535/Project_1/blob/master/Assets/audio/FX%20SAMURAI/Characters%20Sounds/Common/Samurai%20Shodown%20-%20B-%2003.wav)
+
+[Attack Protection 01](https://github.com/marc535/Project_1/blob/master/Assets/audio/FX%20SAMURAI/Characters%20Sounds/Common/Samurai%20Shodown%20-%20ATTACK%20PROTECTION%2001.wav)
+
+[Attack Protection 02](https://github.com/marc535/Project_1/blob/master/Assets/audio/FX%20SAMURAI/Characters%20Sounds/Common/Samurai%20Shodown%20-%20ATTACK%20PROTECTION%2002.wav)
+
+[Attack Protection 03](https://github.com/marc535/Project_1/blob/master/Assets/audio/FX%20SAMURAI/Characters%20Sounds/Common/Samurai%20Shodown%20-%20ATTACK%20PROTECTION%2003.wav)
+
+[Attack Protection 04](https://github.com/marc535/Project_1/blob/master/Assets/audio/FX%20SAMURAI/Characters%20Sounds/Common/Samurai%20Shodown%20-%20ATTACK%20PROTECTION%2004.wav)
+
+[Bomb](https://github.com/marc535/Project_1/blob/master/Assets/audio/FX%20SAMURAI/Characters%20Sounds/Common/Samurai%20Shodown%20-%20BOMB.wav)
+
+[Coin - 01](https://github.com/marc535/Project_1/blob/master/Assets/audio/FX%20SAMURAI/Characters%20Sounds/Common/Samurai%20Shodown%20-%20COIN%20-%2001.wav)
+
+[Coin - 02](https://github.com/marc535/Project_1/blob/master/Assets/audio/FX%20SAMURAI/Characters%20Sounds/Common/Samurai%20Shodown%20-%20COIN%20-%2002.wav)
+
+[Coin - 03](https://github.com/marc535/Project_1/blob/master/Assets/audio/FX%20SAMURAI/Characters%20Sounds/Common/Samurai%20Shodown%20-%20COIN%20-%2003.wav)
+
+[Drop Swords 01](https://github.com/marc535/Project_1/blob/master/Assets/audio/FX%20SAMURAI/Characters%20Sounds/Common/Samurai%20Shodown%20-%20DROP%20SWORDS%2001.wav)
+
+[Drop Swords 02](https://github.com/marc535/Project_1/blob/master/Assets/audio/FX%20SAMURAI/Characters%20Sounds/Common/Samurai%20Shodown%20-%20DROP%20SWORDS%2002.wav)
+
+[Draw Swords](https://github.com/marc535/Project_1/blob/master/Assets/audio/FX%20SAMURAI/Characters%20Sounds/Common/Samurai%20Shodown%20-%20Draw%20Swords.wav)
+
+[Kick](https://github.com/marc535/Project_1/blob/master/Assets/audio/FX%20SAMURAI/Characters%20Sounds/Common/Samurai%20Shodown%20-%20KICK%2001.wav)
+
+[Ground Kick](https://github.com/marc535/Project_1/blob/master/Assets/audio/FX%20SAMURAI/Characters%20Sounds/Common/Samurai%20Shodown%20-%20GROUND%20KICK.wav)
+
+[Kick (miss) - 01](https://github.com/marc535/Project_1/blob/master/Assets/audio/FX%20SAMURAI/Characters%20Sounds/Common/Samurai%20Shodown%20-%20KICK%20(MISS)%20-%2001.wav)
+
+[Kick (miss) - 02](https://github.com/marc535/Project_1/blob/master/Assets/audio/FX%20SAMURAI/Characters%20Sounds/Common/Samurai%20Shodown%20-%20KICK%20(MISS)%20-%2002.wav)
+
+[Kick (miss) - 03](https://github.com/marc535/Project_1/blob/master/Assets/audio/FX%20SAMURAI/Characters%20Sounds/Common/Samurai%20Shodown%20-%20KICK%20(MISS)%20-%2003.wav)
+
+[Punch 01](https://github.com/marc535/Project_1/blob/master/Assets/audio/FX%20SAMURAI/Characters%20Sounds/Common/Samurai%20Shodown%20-%20PUNCH%2001.wav)
+
+[Punch 02](https://github.com/marc535/Project_1/blob/master/Assets/audio/FX%20SAMURAI/Characters%20Sounds/Common/Samurai%20Shodown%20-%20PUNCH%2002.wav)
+
+[Throw Up](https://github.com/marc535/Project_1/blob/master/Assets/audio/FX%20SAMURAI/Characters%20Sounds/Common/Samurai%20Shodown%20-THROW%20UP.wav)
+
