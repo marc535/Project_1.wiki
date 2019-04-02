@@ -233,6 +233,8 @@ Attacks:
 
 ![](https://vignette.wikia.nocookie.net/snk/images/b/b2/Ukyoss.gif/revision/latest?cb=20100507153833)
 
+![](https://pbs.twimg.com/media/D3I41LtWkAEc8Ob.png)
+
 ### CHARLOTTE:
 
 She uses a long range weapon that defines her play style, long range attacks to avoid getting close to the opponents.
