@@ -2,6 +2,19 @@
 
 ## Game Music:
 
+### [Title Music](https://github.com/marc535/Project_1/blob/master/Assets/audio/Title%2C%20menu%20and%20map/Static%20and%20Dynamic%20(Title).ogg)
+[(short edit)](https://github.com/marc535/Project_1/blob/master/Assets/audio/Title%2C%20menu%20and%20map/Static%20and%20Dynamic%20-Short%20Edit-%20(Title).ogg)
+
+
+
+### [Player Select](https://github.com/marc535/Project_1/blob/master/Assets/audio/Title%2C%20menu%20and%20map/Twelve%20Swordsmen%20(Player%20Select).ogg)
+
+
+
+### [Map (before battle)](https://github.com/marc535/Project_1/blob/master/Assets/audio/Title%2C%20menu%20and%20map/Wanderings%20(Map).ogg)
+
+
+
 ### [Stage music:](https://github.com/marc535/Project_1/tree/master/Assets/audio/Characters)
 
 [Charlotte: Foreign Lady](https://github.com/marc535/Project_1/blob/master/Assets/audio/Characters/Foreign%20Lady%20(Charlotte).ogg)
