@@ -342,6 +342,9 @@ Attacks:
 
 ![](https://vignette.wikia.nocookie.net/snk/images/d/d8/Nakoruruss.gif/revision/latest?cb=20100521001230)
 
+![](https://pbs.twimg.com/media/D3I31g-X0AAtXhq.png:large)
+
+
 ### EARTHQUAKE:
 The advantage of earthquake over the other characters is his kusarigama reach that can cross the entire map basically. He can spin towards his opponent and his attacks are quite slow.
 
