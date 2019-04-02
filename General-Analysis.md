@@ -5,6 +5,7 @@
 * [Market Positioning](https://github.com/marc535/Project_1/wiki/General-Analysis#market-positioning)
 * [Technical Profile](https://github.com/marc535/Project_1/wiki/General-Analysis#technical-profile)
 * [History of the game](https://github.com/marc535/Project_1/wiki/General-Analysis#history-of-the-game)
+    * [Development](https://github.com/marc535/Project_1/wiki/General-Analysis#development)
     * [Versions](https://github.com/marc535/Project_1/wiki/General-Analysis#versions)
         * [Differences](https://github.com/marc535/Project_1/wiki/General-Analysis/_edit#differences)
 
@@ -146,7 +147,7 @@ In addition, Samurai Shodown also had three anime adaptations:
 * [Samurai Spirits 2](https://www.imdb.com/title/tt0234650/): Asura Zanmaden in 1999, with two episodes.
 * [Nakoruru](https://www.imdb.com/title/tt0475108/) - Ano hito kara no okurimono in 2002, a one episode OVA. 
 
-## Versions
+### Versions
 
 ### Arcade
 
