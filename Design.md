@@ -5,7 +5,7 @@
 * [Narrative structure](https://github.com/marc535/Project_1/wiki/Design#narrative-structure)
 
 
-    * [Analysis of each level](https://github.com/marc535/Project_1/wiki/Design#analysis-of-each-level)
+* [Analysis of each level](https://github.com/marc535/Project_1/wiki/Design#analysis-of-each-level)
 
     * [Enemires/Bosses](https://github.com/marc535/Project_1/wiki/Design#-enemiesbosses)
 
