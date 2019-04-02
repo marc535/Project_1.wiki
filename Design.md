@@ -1,7 +1,7 @@
 # DESIGN:
 
+![](https://pbs.twimg.com/media/D27_AItUcAAHku_.jpg)
 
-![](https://drive.google.com/open?id=1MPNe1ffH0cQ9gtizUjyCKVjbBC3gBJ8T)
 ## Narrative Structure:
 Shiro Tokisada Amukasa, a very famous Japanese martyr, was killed in 1638 by the Tokugawa Shogunate because of his participation in a revolt in Shimabara. After his death, Shiro is revived as a powerful demon. Shiro is filled with revenge against the Tokugawa Shogunate and unleashes all his dark power against them. Some warriors form around the world(some fictional and some historically accurate) unite to defeat this source of darkness. (Shiro is also a real character that existed in Japan).
 
