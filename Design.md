@@ -10,11 +10,25 @@
 
 * [Level analysis](https://github.com/marc535/Project_1/wiki/Design#level-anlysis)
 * [Endings](https://github.com/marc535/Project_1/wiki/Design#endings)
-    * [Haohmaru's Ending](https://github.com/marc535/Project_1/wiki/Design#haohmaru-ending)
 * [Gameplay](https://github.com/marc535/Project_1/wiki/Design#gameplay)
 * [Characters](https://github.com/marc535/Project_1/wiki/Design#characters)
-
-
+    * [Gen-an](https://github.com/marc535/Project_1/wiki/Design#gen-an)
+    * [Galford](https://github.com/marc535/Project_1/wiki/Design#galford)
+    * [Haohmaru](https://github.com/marc535/Project_1/wiki/Design#haohmaru)
+    * [Ukyo](https://github.com/marc535/Project_1/wiki/Design#ukyo)
+    * [Charlotte](https://github.com/marc535/Project_1/wiki/Design#charlotte)
+    * [Tamtam](https://github.com/marc535/Project_1/wiki/Design#tamtam)
+    * [Kyoshiro](https://github.com/marc535/Project_1/wiki/Design#kyoshiro)
+    * [Hanzo](https://github.com/marc535/Project_1/wiki/Design#hanzo)
+    * [Jubei](https://github.com/marc535/Project_1/wiki/Design#jubei)
+    * [Wan-fu](https://github.com/marc535/Project_1/wiki/Design#wan-fu)
+    * [Nakoruru](https://github.com/marc535/Project_1/wiki/Design#nakoruru)
+    * [Earthquake](https://github.com/marc535/Project_1/wiki/Design#earthquake)
+* [Non-Playable Characters](https://github.com/marc535/Project_1/wiki/Design#non-playable-characters)
+    * [Mamahaha](https://github.com/marc535/Project_1/wiki/Design#mamahaha)
+    * [Poppy](https://github.com/marc535/Project_1/wiki/Design#poppy)
+    * [Kuroko](https://github.com/marc535/Project_1/wiki/Design#kuroko)
+    * [Shiro Tokisada Amakusa](https://github.com/marc535/Project_1/wiki/Design#shiro-tokisada-amakusa)
 
 ## Narrative Structure:
 Shiro Tokisada Amukasa, a very famous Japanese martyr, was killed in 1638 by the Tokugawa Shogunate because of his participation in a revolt in Shimabara. After his death, Shiro is revived as a powerful demon. Shiro is filled with revenge against the Tokugawa Shogunate and unleashes all his dark power against them. Some warriors form around the world(some fictional and some historically accurate) unite to defeat this source of darkness. (Shiro is also a real character that existed in Japan).
