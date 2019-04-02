@@ -1,22 +1,22 @@
 # User Interface
 * [Menu Workflow](https://github.com/marc535/Project_1/wiki/UI/_edit#menu-workflow)
 
-    * [Starting screens](https://github.com/marc535/Project_1/wiki/UI/_edit#starting-screens)
+    * [Starting screens](https://github.com/marc535/Project_1/wiki/UI/starting-screens)
 
-    * [Pre-battle screens](https://github.com/marc535/Project_1/wiki/UI/_edit#pre-battle-screens)
+    * [Pre-battle screens](https://github.com/marc535/Project_1/wiki/UI/pre-battle-screens)
 
-    * [Salutation Screen](https://github.com/marc535/Project_1/wiki/UI/_edit#salutation-screen)
+    * [Salutation Screen](https://github.com/marc535/Project_1/wiki/UI/salutation-screen)
 
-    * [Battle Stages](https://github.com/marc535/Project_1/wiki/UI/_edit#battle-stages)
+    * [Battle Stages](https://github.com/marc535/Project_1/wiki/UI/battle-stages)
 
-    * [End of Battle Screen](https://github.com/marc535/Project_1/wiki/UI/_edit#end-of-battle-screen)
+    * [End of Battle Screen](https://github.com/marc535/Project_1/wiki/UI/end-of-battle-screen)
 
-    * [Returning Screen](https://github.com/marc535/Project_1/wiki/UI/_edit#returning-screen)
+    * [Returning Screen](https://github.com/marc535/Project_1/wiki/UI/returning-screen)
 
-[HUD Analysis](https://github.com/marc535/Project_1/wiki/UI/_edit#hud-analysis)
+[HUD Analysis](https://github.com/marc535/Project_1/wiki/UI/hud-analysis)
 
 
-[Spritesheets](https://github.com/marc535/Project_1/wiki/UI/_edit#spritesheets)
+[Spritesheets](https://github.com/marc535/Project_1/wiki/UI/spritesheets)
 # Menu Workflow
 
 ## Starting screens
