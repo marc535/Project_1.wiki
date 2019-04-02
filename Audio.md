@@ -682,3 +682,18 @@ Round ending:
 
 [Throw Up](https://github.com/marc535/Project_1/blob/master/Assets/audio/FX%20SAMURAI/Characters%20Sounds/Common/Samurai%20Shodown%20-THROW%20UP.wav)
 
+## Menu
+
+[End Combat Points](https://github.com/marc535/Project_1/blob/master/Assets/audio/FX%20SAMURAI/Title%2C%20Menu%20and%20Map/Samurai%20Shodown%20-%20End%20Combat%20Points.wav)
+
+[End of Time](https://github.com/marc535/Project_1/blob/master/Assets/audio/FX%20SAMURAI/Title%2C%20Menu%20and%20Map/Samurai%20Shodown%20-%20End%20of%20Time.wav)
+
+[Enter in Menu](https://github.com/marc535/Project_1/blob/master/Assets/audio/FX%20SAMURAI/Title%2C%20Menu%20and%20Map/Samurai%20Shodown%20-%20Enter%20in%20Menu.wav)
+
+[Game Over](https://github.com/marc535/Project_1/blob/master/Assets/audio/FX%20SAMURAI/Title%2C%20Menu%20and%20Map/Samurai%20Shodown%20-%20GAME%20OVER.wav)
+
+[Losed Match](https://github.com/marc535/Project_1/blob/master/Assets/audio/FX%20SAMURAI/Title%2C%20Menu%20and%20Map/Samurai%20Shodown%20-%20LOSED%20MATCH.wav)
+
+[Life Drop](https://github.com/marc535/Project_1/blob/master/Assets/audio/FX%20SAMURAI/Title%2C%20Menu%20and%20Map/Samurai%20Shodown%20-%20Life%20Drop.wav)
+
+[Selecting in Menu](https://github.com/marc535/Project_1/blob/master/Assets/audio/FX%20SAMURAI/Title%2C%20Menu%20and%20Map/Samurai%20Shodown%20-%20SELECTING%20IN%20MENU.wav)
