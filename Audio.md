@@ -5,15 +5,15 @@
 ### [Title Music](https://github.com/marc535/Project_1/blob/master/Assets/audio/Title%2C%20menu%20and%20map/Static%20and%20Dynamic%20(Title).ogg)
 [(short edit)](https://github.com/marc535/Project_1/blob/master/Assets/audio/Title%2C%20menu%20and%20map/Static%20and%20Dynamic%20-Short%20Edit-%20(Title).ogg)
 
-
+![](https://github.com/marc535/Project_1/blob/master/title.png)
 
 ### [Player Select](https://github.com/marc535/Project_1/blob/master/Assets/audio/Title%2C%20menu%20and%20map/Twelve%20Swordsmen%20(Player%20Select).ogg)
 
-
+![](https://github.com/marc535/Project_1/blob/master/characterselecting.png)
 
 ### [Map (before battle)](https://github.com/marc535/Project_1/blob/master/Assets/audio/Title%2C%20menu%20and%20map/Wanderings%20(Map).ogg)
 
-
+![](https://github.com/marc535/Project_1/blob/master/MAP.png)
 
 ### [Stage music:](https://github.com/marc535/Project_1/tree/master/Assets/audio/Characters)
 
