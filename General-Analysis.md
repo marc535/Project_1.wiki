@@ -234,3 +234,12 @@ As we just showed you above, apart from the NeoGeo, Samurai Shodown was released
     * The announcer says the name of the fighters before or after a fight
     * Exclusive count down mode included
     * Final boss is playable in multiplayer mode with a secret code
+* **Game Boy version**
+    * Includes all the characters, stages, and most of the special moves
+    * Does not include any combo, fatality or voice
+    * All the music tracks included
+* **The Game Gear version**
+    * Offered only 9 characters out of 12
+* **The 3DO version**
+    * Includes camera zoom
+    * Includes all the characters, special moves and fatalities
