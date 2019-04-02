@@ -125,6 +125,9 @@ _Yasuchi Adachi_
 ![](https://github.com/marc535/Project_1/blob/master/Fukui.jpg)
 
 _Tomoki Fukui_
+
+In an interview with Adashi, Fukui and Tate, some interesting facts about the history of the game were revealed. Such as the original concept of the game wasn't a fighting 1v1 game, it all started as an action survivor game against different monsters, which later evolved into the actual game we know, levaing some little easter eggs about this original game idea like Genan
+
 ## Versions
 
 ### Arcade
