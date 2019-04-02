@@ -199,11 +199,11 @@ He uses a claw that can be extended by the use of a hidden chain, and also spits
 
 Attacks: 
 
-Knee Kick
-Gen-An Deadly Claw
-Crawling
-Poison Cloud Puff
-Slaughterhouse Tumble
+Knee Kick 1200
+Gen-An Deadly Claw 1400
+Crawling 0
+Poison Cloud Puff 1350
+Slaughterhouse Tumble 1400
 
 ![](https://vignette.wikia.nocookie.net/snk/images/6/6c/Genanss.gif/revision/latest?cb=20100509121828)
 
@@ -215,13 +215,13 @@ He fights along side with his dog Poppy, and uses teleportation tecnics and illu
 
 Attacks:
 
--Rolling Drop
--Executioner Slash
--Leg Throw
--Stardust Drop
--Wall Jump
--Plasma Blade
--Strike Heads
+-Rolling Drop 1450
+-Executioner Slash 950
+-Leg Throw 800
+-Stardust Drop 600
+-Wall Jump 0
+-Plasma Blade 950
+-Strike Heads 1300
 
 ![](https://vignette.wikia.nocookie.net/snk/images/6/6d/Galfordss.gif/revision/latest?cb=20100505122811)
 
@@ -232,10 +232,10 @@ By using his long katana he can deflect attacks and projectiles form the enemies
 
 Attacks: 
 
--Side Throw
--Vacuum Overhead Throw
--Cyclone Slash
--Crescent Moon Slash
+-Side Throw 1350
+-Vacuum Overhead Throw 1900
+-Cyclone Slash 1650
+-Crescent Moon Slash 2250
 
 ![](https://pbs.twimg.com/media/D3I40XPWkAAwCEC.png)
 
@@ -247,11 +247,11 @@ Ukyo has a more defensive playstyle, reling on counter attacks to defeat the ene
 
 Attacks: 
 
--Destroy Slash
--Sky Drop Throw Slash
--Fall Reprobacy
--Catch Thow
--Concealed Sabre Snowfall Slash
+-Destroy Slash 950
+-Sky Drop Throw Slash 1950
+-Fall Reprobacy 1450
+-Catch Thow 1300
+-Concealed Sabre Snowfall Slash 2000
 
 ![](https://vignette.wikia.nocookie.net/snk/images/b/b2/Ukyoss.gif/revision/latest?cb=20100507153833)
 
@@ -263,9 +263,9 @@ She uses a long range weapon that defines her play style, long range attacks to 
 
 Attacks:
 
--Lance de Lion
--Splash Fount
--Power Gradation
+-Lance de Lion 1550
+-Splash Fount 1200
+-Power Gradation 550
 
 ![](https://vignette.wikia.nocookie.net/snk/images/3/3b/Charlottess.gif/revision/latest?cb=20100429062227)
 
@@ -277,13 +277,13 @@ Utilizing his long limbs and sword he has one of the longest attack ranges in th
 
 Attacks:
 
--Multa Kaput Inclusio
--Multa Gradius Inclusio
--Multa Gradius Inclusio
--Mula Gaboora
--Paguna Paguna
--Ahaooh Gabora
--Pagona Dios
+-Multa Kaput Inclusio 950
+-Multa Gradius Inclusio 850
+-Multa Gradius Inclusio 950
+-Mula Gaboora 1900
+-Paguna Paguna 700
+-Ahaooh Gabora 2250
+-Pagona Dios 1900
 
 ![](https://vignette.wikia.nocookie.net/snk/images/1/1f/Tamtamss.gif/revision/latest?cb=20100509115937)
 
@@ -295,17 +295,17 @@ He fights with a spear and fans. Fighting form a distance and mid-range.
 
 Attacks:
 
- -Lance Throw Fandango
--Whiling Throw
--Hair Strangle Fandango
--Whiling Throw
--Hair Strangle Fandango
--Crawling
--Lion's Tail Blast
--Twisting Heavens
--Dance of Fire
--Cut Wind Fan
--Smoldering Blood Pounce
+ -Lance Throw Fandango 1250
+-Whiling Throw 1450
+-Hair Strangle Fandango 1350
+-Whiling Throw 850
+-Hair Strangle Fandango 700
+-Crawling 0
+-Lion's Tail Blast 2250
+-Twisting Heavens 2050
+-Dance of Fire 950
+-Cut Wind Fan 1350
+-Smoldering Blood Pounce 2250
 
 ![](https://vignette.wikia.nocookie.net/snk/images/a/aa/Kyoshiross.gif/revision/latest?cb=20100517225537)
 
@@ -317,13 +317,13 @@ Being a ninja, he uses the classical moves such as illusions and teleportationâ€
 
 Attacks:
 
--Sky Willing Throw
--Head Throw Slash
--Head Throw
--Rolling Aerial Attack
--Wall Jump
--Ninja Windsplitter
--Ninja Shrike Dash
+-Sky Willing Throw 1200
+-Head Throw Slash 1650
+-Head Throw 1650
+-Rolling Aerial Attack 1150
+-Wall Jump 0
+-Ninja Windsplitter 800
+-Ninja Shrike Dash 950
 
 ![](https://vignette.wikia.nocookie.net/snk/images/d/d4/Hanzohattoriss.gif/revision/latest?cb=20100507163710)
 
@@ -335,11 +335,11 @@ He fights with a katana plus wakizashi set and uses slow but powerfull attacks, 
 
 Attacks:
 
--Shoulder Throw
--Pinwheel Throw
--Sabre Trash
--Geyser Thrust
--Tsunami Sabre
+-Shoulder Throw 1000
+-Pinwheel Throw 950
+-Sabre Trash 2100
+-Geyser Thrust 1100
+-Tsunami Sabre 450
 
 ![](https://vignette.wikia.nocookie.net/snk/images/c/c1/Jubeiyagyuss.gif/revision/latest?cb=20100429053538)
 
@@ -351,14 +351,14 @@ He uses to his massive Chinese sword to deal damage at mid-range, and he can als
 
 Attacks:
 
--Heavy Slash
--Swordplay Blade
--Crushing Tail Smack
--Tail Crusher
--Wall Crusher Toss
--Skull Crusher Slam
--Rolling Spirit Blast
--Spirit Blast                  
+-Heavy Slash 1200
+-Swordplay Blade 1350
+-Crushing Tail Smack 950
+-Tail Crusher 1200
+-Wall Crusher Toss 1350
+-Skull Crusher Slam 1350
+-Rolling Spirit Blast 600
+-Spirit Blast 2250                 
 
 ![](https://vignette.wikia.nocookie.net/snk/images/1/14/Wanfuss.gif/revision/latest?cb=20100509115158)
 
@@ -369,14 +369,14 @@ Nakoruru fights with a kodachi, and a hawk named Mamahaha. She is very fast and 
 
 Attacks:
 
--Cut Sky Throw
--Whiling Breast Blade
--Deadly Cut Claw
--Triple Kick
--Wall Jump
--Annu Mutsube
--Lela Mutsube
--Annube Yatoro
+-Cut Sky Throw 950
+-Whiling Breast Blade 1650
+-Deadly Cut Claw 1450
+-Triple Kick 1500
+-Wall Jump 0
+-Annu Mutsube 1650
+-Lela Mutsube 1200
+-Annube Yatoro 1650
 
 ![](https://vignette.wikia.nocookie.net/snk/images/d/d8/Nakoruruss.gif/revision/latest?cb=20100521001230)
 
@@ -388,11 +388,11 @@ The advantage of earthquake over the other characters is his kusarigama reach th
 
 Attacks:
 
--Death Throw
--Skunk Burst
--Wall Jump
--Fat Chainsaw
--Bounding Fat
+-Death Throw 1450
+-Skunk Burst 2150
+-Wall Jump 0
+-Fat Chainsaw 1850
+-Bounding Fat 1400
 
 ![](https://vignette.wikia.nocookie.net/snk/images/0/0c/Earthquakess.gif/revision/latest?cb=20100410092901)
 
