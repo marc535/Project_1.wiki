@@ -4,7 +4,8 @@
 * [Narrative structure](https://github.com/marc535/Project_1/wiki/Design#narrative-structure)
     * [Difficulty](https://github.com/marc535/Project_1/wiki/Design#-difficulty)
     * [PowerUp/Items](https://github.com/marc535/Project_1/wiki/Design#-powerupsitems)
-    * [Enemies/Bosses](https://github.com/marc535/Project_1/wiki/Design#-enemiesbosses)
+* [Enemies/Bosses](https://github.com/marc535/Project_1/wiki/Design#-enemiesbosses)
+    * [Collision Layout](https://github.com/marc535/Project_1/wiki/Design#-collision-layout)
 
 * [Analysis of each level](https://github.com/marc535/Project_1/wiki/Design#analysis-of-each-level)
 
