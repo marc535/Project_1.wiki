@@ -133,7 +133,12 @@ In an interview with Adashi, Fukui and Tate, some interesting facts about the hi
 
 ### Evolution
 Samurai Shodown was actually the first of a 12 games series, the first 11 were released between the first release of Samurai Shodown in 1993 and 2009, and the last one will be actually released in summer 2019 as a remake of the original samurai Shodown for Xbox, PlayStation4, NintendoSwitch and Windows. 
-In addition, Samurai Shodown also had three anime adaptations 
+
+
+In addition, Samurai Shodown also had three anime adaptations:
+* [Samurai Spirits](https://www.youtube.com/watch?v=OQx0n29WqsY&feature=youtu.be): Haten Gouma no Shou in 1994, which is a full-length film.
+* [Samurai Spirits 2](https://www.imdb.com/title/tt0234650/): Asura Zanmaden in 1999, with two episodes.
+* [Nakoruru](https://www.imdb.com/title/tt0475108/) - Ano hito kara no okurimono in 2002, a one episode OVA. 
 
 ## Versions
 
