@@ -1,8 +1,38 @@
 # AUDIO
 
-## Characters:
+## Game Music:
 
-[Characters](https://github.com/marc535/Project_1/tree/master/Assets/audio/Characters)
+### [Stage music:](https://github.com/marc535/Project_1/tree/master/Assets/audio/Characters)
+
+[Charlotte: Foreign Lady](https://github.com/marc535/Project_1/blob/master/Assets/audio/Characters/Foreign%20Lady%20(Charlotte).ogg)
+
+[Earthquake: Earth](https://github.com/marc535/Project_1/blob/master/Assets/audio/Characters/Earth%20(Earthquake).ogg)
+
+[Galford: Tunny](https://github.com/marc535/Project_1/blob/master/Assets/audio/Characters/Tunny%20(Galford).ogg)
+
+[Gen-an: Ogre](https://github.com/marc535/Project_1/blob/master/Assets/audio/Characters/Ogre%20(Gen-an%20Shiranui).ogg)
+
+[Hanzo: Shadow](https://github.com/marc535/Project_1/blob/master/Assets/audio/Characters/Shadow%20(Hanzo%20Hattori).ogg)
+
+[Haohmaru: Masculine Song -Sun-](https://github.com/marc535/Project_1/blob/master/Assets/audio/Characters/Masculine%20Song%20-Sun-%20(Haohmaru).ogg)
+
+[Ukyo: Masculine Song -Moon-](https://github.com/marc535/Project_1/blob/master/Assets/audio/Characters/Masculine%20Song%20-Moon-%20(Ukyo%20Tachibana).ogg)
+
+[Jubei: Bamboo Thicket](https://github.com/marc535/Project_1/blob/master/Assets/audio/Characters/Bamboo%20Thicket%20(Jubei%20Yagyu).ogg)
+
+[Kyoshiro: Comma-Shaped Bead](https://github.com/marc535/Project_1/blob/master/Assets/audio/Characters/Comma-Shaped%20Bead%20(Kyoshiro%20Senryo).ogg)
+
+[Nakoruru: Banquet of Nature](https://github.com/marc535/Project_1/blob/master/Assets/audio/Characters/Banquet%20of%20Nature%20(Nakoruru).ogg)
+
+[Tam Tam: Barbarian](https://github.com/marc535/Project_1/blob/master/Assets/audio/Characters/Barbarian%20(Tam%20Tam).ogg)
+
+[Wan-Fu: Tiger King](https://github.com/marc535/Project_1/blob/master/Assets/audio/Characters/Wan-Fu%20(Wan-Fu).ogg)
+
+[Amakusa: Heartbeat](https://github.com/marc535/Project_1/blob/master/Assets/audio/Music/Heartbeat%20(Amakusa%20Shiro%20Tokisada%201).ogg)
+
+[Amakusa: Darkness](https://github.com/marc535/Project_1/blob/master/Assets/audio/Music/Darkness%20(Amakusa%20Shiro%20Tokisada%202).ogg)
+
+
 
 ## Endings:
 
