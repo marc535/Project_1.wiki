@@ -2,9 +2,7 @@
 
 ### index:
 
-
--Narrative structure
-
+[Narrative structure](https://github.com/marc535/Project_1/wiki/Design#narrative-structure)
 -Analysis of each level
 
 -Enemies/bosses
