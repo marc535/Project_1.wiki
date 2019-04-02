@@ -25,7 +25,7 @@ _Iron Fist_ in English, it was developed and published by Namco and it originall
 
 ![](https://github.com/marc535/Project_1/blob/master/Tekken_SC2.jpg)
 
-* **Mortal Kombat(1992)** 
+* **Mortal Kombat(1992):** 
 First title of the very successful Mortal Kombat franchise and series, developed and published by Midway, it became a best seller at the time at it still remains at the top of the fighting games in history. It first introduced its unique five-button control scheme, as well as, the world popular gory ending called fatalities ([_Top 20 best fatalities in history of Mortal Kombat_](https://www.youtube.com/watch?v=vrGodH-tnos))
 
 ![](https://github.com/marc535/Project_1/blob/master/hqdefault.jpg)
