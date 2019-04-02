@@ -2,21 +2,15 @@
 
 ### index:
 * [Narrative structure](https://github.com/marc535/Project_1/wiki/Design#narrative-structure)
+* [Analysis of each level](https://github.com/marc535/Project_1/wiki/Design#analysis-of-each-level)
     * [Difficulty](https://github.com/marc535/Project_1/wiki/Design#-difficulty)
     * [PowerUp/Items](https://github.com/marc535/Project_1/wiki/Design#-powerupsitems)
 * [Enemies/Bosses](https://github.com/marc535/Project_1/wiki/Design#-enemiesbosses)
     * [Collision Layout](https://github.com/marc535/Project_1/wiki/Design#-collision-layout)
 
-* [Analysis of each level](https://github.com/marc535/Project_1/wiki/Design#analysis-of-each-level)
-
-* [Enemires/Bosses](https://github.com/marc535/Project_1/wiki/Design#-enemiesbosses)
-
 * [Level analysis](https://github.com/marc535/Project_1/wiki/Design#level-anlysis)
-
 * [Endings](https://github.com/marc535/Project_1/wiki/Design#endings)
-
 * [Gameplay](https://github.com/marc535/Project_1/wiki/Design#gameplay)
-
 * [Characters](https://github.com/marc535/Project_1/wiki/Design#characters)
 
 
