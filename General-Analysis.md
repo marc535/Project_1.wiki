@@ -121,7 +121,9 @@ Samurai Shodown was released by SNK Corporation (japanese videogame software and
 ![_Yasushi Adachi_](https://github.com/marc535/Project_1/blob/master/Adachi.JPG)
 
 _Yasuchi Adachi_
+
 ![](https://github.com/marc535/Project_1/blob/master/Fukui.jpg)
+
 _Tomoki Fukui_
 ## Versions
 
