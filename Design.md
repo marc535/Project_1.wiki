@@ -17,8 +17,6 @@
 
 -[Characters](https://github.com/marc535/Project_1/wiki/Design#characters)
 
--[Characters](https://github.com/marc535/Project_1/wiki/Design#characters)
-
 
 
 ## Narrative Structure:
