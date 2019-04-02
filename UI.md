@@ -1,5 +1,5 @@
 # User Interface
-* [Menu Workflow](https://github.com/marc535/Project_1/wiki/UI/_edit#menu-workflow)
+* [Menu Workflow](https://github.com/marc535/Project_1/wiki/UI/_menu-workflow)
 
     * [Starting screens](https://github.com/marc535/Project_1/wiki/UI/starting-screens)
 
