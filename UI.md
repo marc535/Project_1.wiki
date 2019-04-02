@@ -13,6 +13,8 @@
 
     * [Returning Screen](https://github.com/marc535/Project_1/wiki/UI#returning-screen)
 
+[UI Navigation Map](https://github.com/marc535/Project_1/wiki/UI#ui-navigation-map)
+
 [HUD Analysis](https://github.com/marc535/Project_1/wiki/UI#hud-analysis)
 
 
