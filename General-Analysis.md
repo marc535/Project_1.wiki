@@ -203,3 +203,20 @@ NA: 1995
 ### FM Towns
 
 JP: September 1995
+
+**Differences:** As we just showed you above, apart from the NeoGeo, Samurai Shodown was released in many other consoles. Therefore, each version must adjust correctly to each console so it's as suitable and efficient as possible. There weren't many huge changes though, however, we'll still mention them:
+* **The mega Drive/Genesis version**
+    * Omit the character [Eartquake](https://github.com/marc535/Project_1/wiki/Design#earthquake) and its stage
+    *Don't have a camera zoom, instead there is a close zoom camera locked
+    *Some attacks were removed partially or entirely
+    *Final boss is playable in multiplayer mode without the need of a cheat code
+    *Lack the arcade introduction and portions of some character's endings missing
+    *The announcer doesn't say the name of the fighters before or after a fight
+
+* **SEGA CD version**
+    * Omit the character [Eartquake](https://github.com/marc535/Project_1/wiki/Design#earthquake) and its stage
+    *Don't have a camera zoom, instead there is a close zoom camera locked
+    *Final boss is playable in multiplayer mode without the need of a cheat code
+    *The announcer doesn't say the name of the fighters before or after a fight
+
+* **SEGA CD version**
