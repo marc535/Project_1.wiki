@@ -16,12 +16,12 @@
 As we've mentioned earlier, Samurai Shodown is a fighting game(subgenre of action games) developed in the early 90's, therefore, most of the games of the same genre and similar release dates had the same inspirations. The first appeareances of the games that inspired Samurai Shodown and similars were between the mid 70's and early 80's.
 The fighting game eventually became the top genre for competitive video gaming in the early to mid-1990s, especially in arcades. This period resulted in the appearance of lots of other popular fighting games, including successful and long running franchises like:
 
-**Street Fighter(1987): ** 
+**Street Fighter(1987):** 
  One of the most popular series of fighting games in videogame history, developed and published by Capcom, that started with their first release in 1987 and nowadays it's still releasing. In fact, the last Street Fighter was just released in January 2018. The first Street Fighter was an inspiration for most of the fighting arcade games and it first introduced special hidden attacks. Later on, the even more successful Street Fighter II refined and popularized the conventions of the genre.
 
 ![](https://github.com/marc535/Project_1/blob/master/SF1.png)
 
-**Tekken(1994): **
+**Tekken(1994):**
 Iron Fist in English, it was developed and published by Namco and it originally was just a test for animating 3D character models. 
 
 ![](https://github.com/marc535/Project_1/blob/master/Tekken_SC2.jpg)
