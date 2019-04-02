@@ -1,7 +1,6 @@
 # DESIGN:
 
 ### index:
-
 * [Narrative structure](https://github.com/marc535/Project_1/wiki/Design#narrative-structure)
     * [Difficulty](https://github.com/marc535/Project_1/wiki/Design#-difficulty)
     * [PowerUp/Items](https://github.com/marc535/Project_1/wiki/Design#-powerupsitems)
