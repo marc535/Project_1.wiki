@@ -1,5 +1,23 @@
 # DESIGN:
 
+### index:
+-Narrative structure
+
+-Analysis of each level
+
+-Enemies/bosses
+
+-Level Anlysis
+
+-Endings
+
+-Gameplay
+
+-Characters
+
+-Controls
+
+
 
 
 ## Narrative Structure:
