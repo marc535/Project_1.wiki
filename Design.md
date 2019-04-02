@@ -215,6 +215,8 @@ Attacks:
 -Cyclone Slash
 -Crescent Moon Slash
 
+![](https://pbs.twimg.com/media/D3I40XPWkAAwCEC.png)
+
 ![](https://vignette.wikia.nocookie.net/snk/images/d/d5/Haohmaruss.gif/revision/latest?cb=20100429054831)
 
 ### UKYO:
