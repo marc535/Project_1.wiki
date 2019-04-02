@@ -189,6 +189,8 @@ Slaughterhouse Tumble
 
 ![](https://vignette.wikia.nocookie.net/snk/images/6/6c/Genanss.gif/revision/latest?cb=20100509121828)
 
+![](https://pbs.twimg.com/media/D3I61rwWsAA73LV.png)
+
 ### GALFORD:
 
 He fights along side with his dog Poppy, and uses teleportation tecnics and illusions to confuse the opponent.
@@ -287,6 +289,8 @@ Attacks:
 
 ![](https://vignette.wikia.nocookie.net/snk/images/a/aa/Kyoshiross.gif/revision/latest?cb=20100517225537)
 
+![](https://pbs.twimg.com/media/D3I62XLX0AAR4oL.png)
+
 ### HANZO:
 
 Being a ninja, he uses the classical moves such as illusions and teleportation’s and then uses bone-breaking grappling.
@@ -367,6 +371,8 @@ Attacks:
 -Bounding Fat
 
 ![](https://vignette.wikia.nocookie.net/snk/images/0/0c/Earthquakess.gif/revision/latest?cb=20100410092901)
+
+![](https://pbs.twimg.com/media/D3I62HOX4AAnyXX.png)
 
 ## Non-Playable Characters:
 
