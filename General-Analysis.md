@@ -119,13 +119,13 @@ The SNK video chipset allows the system to draw sprites that can be 16 to 512 pi
 ### Development
 Samurai Shodown was released by SNK Corporation (japanese videogame software and hardware company) the 7th of July, 1993, with the original name of Samurai Spirits (サムライスピリッツ). The game was developed and published for the Neo Geo arcade and home platform. The series were originally created, produced and directed by Yasushi Adachi. The developing team was formed by SNK programmers, former Capcom employees, the background designer Tomoki Fukui and the composer Norio Tate.
 
-![_Yasushi Adachi_](https://github.com/marc535/Project_1/blob/master/Adachi.JPG)
-
 _Yasuchi Adachi_
 
-![](https://github.com/marc535/Project_1/blob/master/Fukui.jpg)
+![_Yasushi Adachi_](https://github.com/marc535/Project_1/blob/master/Adachi.JPG)
 
 _Tomoki Fukui_
+
+![](https://github.com/marc535/Project_1/blob/master/Fukui.jpg)
 
 In an interview with Adashi, Fukui and Tate, some interesting facts about the history of the game were revealed. Such as the original concept of the game wasn't a fighting 1v1 game, it all started as an action survivor game against different monsters, however Ashida didn't feel like that would globally appeal as much as he wanted, therefore, it later evolved into the actual game we know, leaving some little easter eggs about this original game idea like [Gen-an](https://github.com/marc535/Project_1/wiki/Design#gen-an)
 
