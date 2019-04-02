@@ -1,6 +1,6 @@
 # DESIGN:
 
-![](https://pbs.twimg.com/media/D27_AItUcAAHku_.jpg)
+
 
 ## Narrative Structure:
 Shiro Tokisada Amukasa, a very famous Japanese martyr, was killed in 1638 by the Tokugawa Shogunate because of his participation in a revolt in Shimabara. After his death, Shiro is revived as a powerful demon. Shiro is filled with revenge against the Tokugawa Shogunate and unleashes all his dark power against them. Some warriors form around the world(some fictional and some historically accurate) unite to defeat this source of darkness. (Shiro is also a real character that existed in Japan).
@@ -269,6 +269,8 @@ Attacks:
 
 ![](https://vignette.wikia.nocookie.net/snk/images/1/1f/Tamtamss.gif/revision/latest?cb=20100509115937)
 
+![](https://pbs.twimg.com/media/D3I77s6X0AE9Nke.png)
+
 ### KYOSHIRO:
 
 He fights with a spear and fans. Fighting form a distance and mid-range.
@@ -323,6 +325,8 @@ Attacks:
 
 ![](https://vignette.wikia.nocookie.net/snk/images/c/c1/Jubeiyagyuss.gif/revision/latest?cb=20100429053538)
 
+![](https://pbs.twimg.com/media/D3I77ZAX0AAnJUZ.png)
+
 ### WAN-FU:
 
 He uses to his massive Chinese sword to deal damage at mid-range, and he can also throw his sword to deal damage at opponents dar away.
@@ -339,6 +343,8 @@ Attacks:
 -Spirit Blast                  
 
 ![](https://vignette.wikia.nocookie.net/snk/images/1/14/Wanfuss.gif/revision/latest?cb=20100509115158)
+
+![](https://pbs.twimg.com/media/D3I78XLXgAEeeud.png)
 
 ### NAKORURU: 
 Nakoruru fights with a kodachi, and a hawk named Mamahaha. She is very fast and can recover from attacks fairly quickly
