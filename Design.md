@@ -205,6 +205,8 @@ Attacks:
 
 ![](https://vignette.wikia.nocookie.net/snk/images/6/6d/Galfordss.gif/revision/latest?cb=20100505122811)
 
+![](https://pbs.twimg.com/media/D3I42e9WkAALsfl.png)
+
 ### HAOHMARU:
 By using his long katana he can deflect attacks and projectiles form the enemies, and he can also send tornados to deal damage.
 
@@ -246,6 +248,8 @@ Attacks:
 -Power Gradation
 
 ![](https://vignette.wikia.nocookie.net/snk/images/3/3b/Charlottess.gif/revision/latest?cb=20100429062227)
+
+![](https://pbs.twimg.com/media/D3I6OOkWkAA61oh.png)
 
 ### TAMTAM:
 
@@ -298,6 +302,8 @@ Attacks:
 -Ninja Shrike Dash
 
 ![](https://vignette.wikia.nocookie.net/snk/images/d/d4/Hanzohattoriss.gif/revision/latest?cb=20100507163710)
+
+![](https://pbs.twimg.com/media/D3I41hOXcAAXsCa.png)
 
 ### JUBEI: 
 
