@@ -8,7 +8,7 @@
 
 ## Genre
 
-[Samurai Shodown](https://en.wikipedia.org/wiki/Samurai_Shodown_(video_game)) is a fighting videogame, which means that the player controls a character in a 1 vs 1 combat and also one of the most popular arcade genre. The fighting genre is actually a subgenre of the action one and it became so popular with the release of games such as _Heavyweight Champ, Karate Champ, The Way of the Exploding Fist_ and other similar games The opponent can be AI or controlled by another player. The combat matches consist of several rounds in an arena. All characters have basic moves such as punch, block and counter-attack and combos. 
+[Samurai Shodown](https://en.wikipedia.org/wiki/Samurai_Shodown_(video_game)) is a fighting videogame, which means that the player controls a character in a 1 vs 1 combat and also one of the most popular arcade genre. The fighting genre is actually a subgenre of the action one and it became so popular with the release of games such as _Heavyweight Champ, Karate Champ, The Way of the Exploding Fist_ and other similar games. In a fighting game, the opponent can be AI or controlled by another player (solo or multiplayer mode). The combat matches consist of several rounds in an arena until one of the player's get KO or the time runs out. All characters have basic moves such as punch, block and counter-attack and combos (chained attacks, some might be very hard to master). 
 
 ![](https://github.com/marc535/Project_1/blob/master/in-game-owo.jpg) 
 
