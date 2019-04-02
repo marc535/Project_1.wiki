@@ -29,6 +29,7 @@
     * [Poppy](https://github.com/marc535/Project_1/wiki/Design#poppy)
     * [Kuroko](https://github.com/marc535/Project_1/wiki/Design#kuroko)
     * [Shiro Tokisada Amakusa](https://github.com/marc535/Project_1/wiki/Design#shiro-tokisada-amakusa)
+* [Controls](https://github.com/marc535/Project_1/wiki/Design#controls)
 
 ## Narrative Structure:
 Shiro Tokisada Amukasa, a very famous Japanese martyr, was killed in 1638 by the Tokugawa Shogunate because of his participation in a revolt in Shimabara. After his death, Shiro is revived as a powerful demon. Shiro is filled with revenge against the Tokugawa Shogunate and unleashes all his dark power against them. Some warriors form around the world(some fictional and some historically accurate) unite to defeat this source of darkness. (Shiro is also a real character that existed in Japan).
