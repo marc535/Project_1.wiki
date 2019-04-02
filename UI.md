@@ -52,6 +52,11 @@ Before going back to the main menu, the player is asked if he would like to play
 ![](https://github.com/marc535/Project_1/blob/master/Assets/Sprite_Sheets/UI/anotherplayrequestcontinue.png)
 
 ![](https://github.com/marc535/Project_1/blob/master/gameover.png)
+
+# UI NAVIGATION MAP
+
+![](https://github.com/marc535/Project_1/blob/master/ui%20flowchart.png)
+
 # HUD Analysis
 The HUD is composed by different elements:
 * Top-left corner: LIFEBAR shows your health and decreases as your opponent damages you
