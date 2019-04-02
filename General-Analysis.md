@@ -6,6 +6,7 @@
 * [Technical Profile](https://github.com/marc535/Project_1/wiki/General-Analysis#technical-profile)
 * [History of the game](https://github.com/marc535/Project_1/wiki/General-Analysis#history-of-the-game)
     * [Versions](https://github.com/marc535/Project_1/wiki/General-Analysis#versions)
+        * [Differences](https://github.com/marc535/Project_1/wiki/General-Analysis/_edit#differences)
 
 ## Genre
 
@@ -205,7 +206,8 @@ NA: 1995
 
 JP: September 1995
 
-###**Differences:** As we just showed you above, apart from the NeoGeo, Samurai Shodown was released in many other consoles. Therefore, each version must adjust correctly to each console so it's as suitable and efficient as possible. There weren't many huge changes though, however, we'll still mention them:
+### **Differences:** 
+As we just showed you above, apart from the NeoGeo, Samurai Shodown was released in many other consoles. Therefore, each version must adjust correctly to each console so it's as suitable and efficient as possible. There weren't many huge changes though, however, we'll still mention them:
 * **The mega Drive/Genesis version**
     * Omit the character [Eartquake](https://github.com/marc535/Project_1/wiki/Design#earthquake) and its stage
     * Don't have a camera zoom, instead there is a close zoom camera locked (better character detail, smaller fighting area)
