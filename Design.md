@@ -7,13 +7,10 @@
     * [PowerUp/Items](https://github.com/marc535/Project_1/wiki/Design#-powerupsitems)
 * [Enemies/Bosses](https://github.com/marc535/Project_1/wiki/Design#-enemiesbosses)
     * [Collision Layout](https://github.com/marc535/Project_1/wiki/Design#-collision-layout)
-
 * [Level analysis](https://github.com/marc535/Project_1/wiki/Design#level-anlysis)
 * [Endings](https://github.com/marc535/Project_1/wiki/Design#endings)
 * [Gameplay](https://github.com/marc535/Project_1/wiki/Design#gameplay)
 * [Characters](https://github.com/marc535/Project_1/wiki/Design#characters)
-
-
 
 ## Narrative Structure:
 Shiro Tokisada Amukasa, a very famous Japanese martyr, was killed in 1638 by the Tokugawa Shogunate because of his participation in a revolt in Shimabara. After his death, Shiro is revived as a powerful demon. Shiro is filled with revenge against the Tokugawa Shogunate and unleashes all his dark power against them. Some warriors form around the world(some fictional and some historically accurate) unite to defeat this source of darkness. (Shiro is also a real character that existed in Japan).
