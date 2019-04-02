@@ -8,7 +8,7 @@
 
 ## Genre
 
-[Samurai Shodown](https://en.wikipedia.org/wiki/Samurai_Shodown_(video_game)) is a fighting videogame, which means that the player controls a character in a 1 vs 1 combat and also one of the most popular arcade genre. The opponent can be AI or controlled by another player. The combat matches consist of several rounds in an arena. All characters have basic moves such as punch, block and counter-attack and combos. 
+[Samurai Shodown](https://en.wikipedia.org/wiki/Samurai_Shodown_(video_game)) is a fighting videogame, which means that the player controls a character in a 1 vs 1 combat and also one of the most popular arcade genre. The fighting genre is actually a subgenre of the action one and it became so popular with the release of games such as _Heavyweight Champ, Karate Champ, The Way of the Exploding Fist_ and other similar games The opponent can be AI or controlled by another player. The combat matches consist of several rounds in an arena. All characters have basic moves such as punch, block and counter-attack and combos. 
 
 ![](https://github.com/marc535/Project_1/blob/master/in-game-owo.jpg) 
 
@@ -116,7 +116,7 @@ The SNK video chipset allows the system to draw sprites that can be 16 to 512 pi
 
 ## History of the game:
 
-Samurai Shodown was released by SNK the 7th of July, 1993. The game was developed and published for the Neo Geo arcade and home platform.
+Samurai Shodown was released by SNK Corporation (japanese videogame software and hardware company) the 7th of July, 1993, with the original name of Samurai Spirits (サムライスピリッツ). The game was developed and published for the Neo Geo arcade and home platform. The series were originally created, produced and directed by Yasushi Adachi. The developing team was formed by SNK programmers, former Capcom employees, the background designer Tomoki Fukui and the composer Norio Tate.
 
 ## Versions
 
